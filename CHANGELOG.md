@@ -2,6 +2,28 @@
 
 What is new in each version of the [3D Supra](https://silvertec-belgium.github.io/supra-a90-take-apart/). The newest version is at the top.
 
+## 1.6 (25 December 2026)
+
+A full check of the app and the 3D car.
+
+**Added**
+- The small "TOYOTA" name plate above "Supra" at the back, as on European cars.
+
+**Corrected in the 3D car**
+- The front subframe and a few other parts stuck out below the cover under the car. The lowest point is now 119 mm above the road, as published.
+- "Supra" at the back sits on the bumper, so it stays there when the hatch opens.
+
+**Corrected in the texts**
+- The hood opens at the front and turns on hinges near the windshield.
+- The turbo bolts to the two exhaust ports of the cylinder head.
+- Materials: the front side members and the inner wings are aluminum.
+- Small mistakes in the texts about the steering, the front fenders and the place of the engine.
+- A double period in the details of some part numbers.
+
+**Changed**
+- Small phones: the title and the buttons at the top no longer overlap.
+- The camera buttons step aside when the panel covers most of the picture.
+
 ## 1.5.1 (25 December 2026)
 
 **Corrected**
