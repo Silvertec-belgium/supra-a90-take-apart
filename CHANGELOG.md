@@ -2,6 +2,11 @@
 
 What is new in each version of the [3D Supra](https://silvertec-belgium.github.io/supra-a90-take-apart/). The newest version is at the top.
 
+## 1.6.1 (25 December 2026)
+
+**Corrected in the 3D car**
+- The door mirrors were too short. The car now measures 2,026 mm from mirror to mirror, as in the owner's manual.
+
 ## 1.6 (25 December 2026)
 
 A full check of the app and the 3D car.
