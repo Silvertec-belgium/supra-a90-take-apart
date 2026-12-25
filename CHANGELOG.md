@@ -2,6 +2,17 @@
 
 What is new in each version of the [3D Supra](https://silvertec-belgium.github.io/supra-a90-take-apart/). The newest version is at the top.
 
+## 1.9 (25 December 2026)
+
+**Faster on simpler laptops and phones**
+- Shadows are only drawn again when a part or the light changes, and no longer in every picture while you turn the car. That was about two thirds of all the drawing work. The picture stays exactly the same.
+- Lamps that are off no longer cost anything.
+- A device that cannot keep up gets a slightly less sharp picture while something moves. As soon as you stop, the picture is fully sharp again. Fast computers do not change.
+
+**Added**
+- **Picture quality** under View: Automatic, High or Light. The page remembers your choice.
+- On Windows the page says once when the browser uses the simple graphics chip, with a link to the steps in the [user guide](USER-GUIDE.md#slow-on-windows-let-the-browser-use-the-graphics-card).
+
 ## 1.8.5 (25 December 2026)
 
 **Corrected in the Workshop, Strip**

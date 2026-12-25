@@ -121,6 +121,16 @@ The buttons below them jump to a fixed view, such as Front, Engine bay or Undern
 
 The first visit to a place takes a moment, because it is built in your browser. If the picture is not smooth on your device, choose **Car park** or **Studio**.
 
+**Picture quality** decides how much work your device has to do:
+
+| Button | What it does |
+|---|---|
+| **Automatic** | The full picture. If your device cannot keep up, the picture is a little less sharp while you move, and sharp again as soon as you stop. |
+| **High** | Always the full picture, also when that is slow |
+| **Light** | Less sharp while you move, on every device. This also saves battery. |
+
+The page remembers your choice.
+
 ## 5. Controls: doors, lights and the lift
 
 - **Open:** hood, boot, both doors and the windows. **Lift the car** puts it on a two-post lift, so that you can look underneath.
@@ -221,7 +231,7 @@ A tag shows whether a job comes from Toyota's repair manual, is written by AI, o
 |---|---|
 | "This page needs WebGL" | Turn on hardware acceleration in your browser, or try another browser |
 | An old version | Reload the page with Ctrl+F5. The version number is at the bottom of the help. |
-| It is slow | Choose Car park or Studio, close other tabs, and switch off part names. On a Windows laptop with two graphics chips, [let the browser use the fast one](#slow-on-windows-let-the-browser-use-the-graphics-card) |
+| It is slow | Under **View**, set **Picture quality** to **Light**. Choose Car park or Studio, close other tabs, and switch off part names. On a Windows laptop with two graphics chips, [let the browser use the fast one](#slow-on-windows-let-the-browser-use-the-graphics-card) |
 | A part is missing | Press **Put everything back** under View, and look under **My car** whether the part is hidden for your car |
 | Something is wrong | [Report a problem](https://github.com/Silvertec-belgium/supra-a90-take-apart/issues/new?template=report-a-problem.yml) |
 | Something is missing or could be better | [Share an idea](https://github.com/Silvertec-belgium/supra-a90-take-apart/issues/new?template=request-a-feature.yml) |
