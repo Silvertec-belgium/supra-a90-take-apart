@@ -1,0 +1,56 @@
+name: Report a problem
+description: Something doesn't work, looks wrong, or is not correct. You can add photos.
+title: "[Problem] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping to make the 3D Supra better!
+        Everything you post here is public, so leave out private things such as your address, license plate or chassis number.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What kind of problem is it?
+      options:
+        - Something doesn't work
+        - A part looks wrong or is in the wrong place
+        - A part number, price or explanation is wrong
+        - A repair step or torque is wrong
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What is wrong?
+      description: Tell us what you see, and what you expected. One problem per form works best.
+      placeholder: "For example: the left mirror floats next to the door when I open the window"
+    validations:
+      required: true
+  - type: textarea
+    id: where
+    attributes:
+      label: Where do you see it?
+      description: For example the tab, the part, or the name of the job and the step.
+      placeholder: "For example: Workshop, Jobs, Front brake pads and discs, step 4"
+  - type: input
+    id: device
+    attributes:
+      label: Your device and browser
+      description: Only if something doesn't work or looks strange.
+      placeholder: "For example: iPhone 15, Safari"
+  - type: textarea
+    id: car
+    attributes:
+      label: Your car
+      description: Only if it matters. For example the country, the year and the version.
+      placeholder: "For example: Belgium, 2019, 3.0 with Premium Pack"
+  - type: upload
+    id: photos
+    attributes:
+      label: Photos or screenshots
+      description: Drag them here, or click to choose them. Only use photos that you took yourself or may share.
+    validations:
+      required: false
+      accept: ".png,.jpg,.jpeg,.gif,.webp,.mp4,.mov"

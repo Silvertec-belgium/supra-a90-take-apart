@@ -118,9 +118,17 @@ At this moment, 38 of the 40 jobs are based on the manual. The front fender and 
 
 Did you do a job on your own Supra? Open that job in the app, choose the step and press **Share your own tip**, or [open the form here](https://github.com/Silvertec-belgium/supra-a90-take-apart/issues/new?template=share-a-tip.yml). You can add photos. Every tip is read first, so it does not appear in the app straight away. You need a free GitHub account, and what you post is public.
 
-## Request a feature
+## Report a problem or share an idea
 
-Would you like to see something new, or is something not right? **[Request a feature](https://github.com/Silvertec-belgium/supra-a90-take-apart/issues/new?template=request-a-feature.yml)**. Tell us what you want and which part of the car it is about, and add photos if you have them. You need a free GitHub account, and what you post is public.
+Everything helps to make this better, small things too.
+
+| | |
+|---|---|
+| **[Report a problem](https://github.com/Silvertec-belgium/supra-a90-take-apart/issues/new?template=report-a-problem.yml)** | Something doesn't work, a part looks wrong or sits in the wrong place, or a part number, price or repair step is not correct |
+| **[Share an idea](https://github.com/Silvertec-belgium/supra-a90-take-apart/issues/new?template=request-a-feature.yml)** | A new feature, a nicer look, more detail on a part, or something that could be easier |
+| **[Share a repair tip](https://github.com/Silvertec-belgium/supra-a90-take-apart/issues/new?template=share-a-tip.yml)** | Something you learned while you worked on your own Supra |
+
+You can add photos and screenshots. You need a free GitHub account, and what you post is public. You can also [see what others asked](https://github.com/Silvertec-belgium/supra-a90-take-apart/issues?q=is%3Aissue).
 
 ## Which Supra is it?
 
@@ -170,7 +178,11 @@ There are no accounts, cookies or trackers in the page. Your settings and your o
 
 ## Run it offline
 
-Click **Code**, then **Download ZIP**. Extract the zip and double-click `index.html`.
+1. Open the [newest release](https://github.com/Silvertec-belgium/supra-a90-take-apart/releases/latest).
+2. Under **Assets**, download the file that starts with `supra-a90-take-apart`.
+3. Extract the zip and double-click `index.html`.
+
+Older versions are in the [list of releases](https://github.com/Silvertec-belgium/supra-a90-take-apart/releases), and the [changelog](CHANGELOG.md) tells what changed.
 
 ## Terms of use and credits
 

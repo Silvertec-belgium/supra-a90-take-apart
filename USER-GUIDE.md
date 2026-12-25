@@ -218,4 +218,5 @@ A tag shows whether a job comes from Toyota's repair manual, is written by AI, o
 | An old version | Reload the page with Ctrl+F5. The version number is at the bottom of the help. |
 | It is slow | Choose Car park or Studio, close other tabs, and switch off part names |
 | A part is missing | Press **Put everything back** under View, and look under **My car** whether the part is hidden for your car |
-| Something is wrong or missing | [Tell us with this form](https://github.com/Silvertec-belgium/supra-a90-take-apart/issues/new?template=request-a-feature.yml) |
+| Something is wrong | [Report a problem](https://github.com/Silvertec-belgium/supra-a90-take-apart/issues/new?template=report-a-problem.yml) |
+| Something is missing or could be better | [Share an idea](https://github.com/Silvertec-belgium/supra-a90-take-apart/issues/new?template=request-a-feature.yml) |

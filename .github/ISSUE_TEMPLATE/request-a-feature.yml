@@ -1,6 +1,6 @@
-name: Request a feature
-description: Ask for something new, or tell us what is not right yet. You can add photos.
-title: "[Request] "
+name: Share an idea
+description: Ask for a new feature, or tell us what could look or work better. You can add photos.
+title: "[Idea] "
 labels: ["enhancement"]
 body:
   - type: markdown
@@ -12,7 +12,7 @@ body:
     id: wish
     attributes:
       label: What would you like?
-      description: Describe it in your own words. One request per form works best.
+      description: A new feature, a nicer look, more detail on a part, or something that could be easier. One idea per form works best.
       placeholder: "For example: show how the active differential works"
     validations:
       required: true
@@ -40,7 +40,7 @@ body:
     id: car
     attributes:
       label: Your car
-      description: Only if it matters for your request. For example the country, the year, and the engine.
+      description: Only if it matters for your idea. For example the country, the year, and the engine.
       placeholder: "For example: Belgium, 2019, 3.0 automatic"
   - type: upload
     id: photos
