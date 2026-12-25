@@ -2,6 +2,24 @@
 
 What is new in each version of the [3D Supra](https://silvertec-belgium.github.io/supra-a90-take-apart/). The newest version is at the top.
 
+## 1.9.2 (25 December 2026)
+
+**Solved**
+- My car: pressing **Change** did nothing, because only the left part of the line could be clicked.
+- Clicking the name of a part in the picture did nothing. It now shows the part with its description, part number and price, in every view. After such a click no other part could be selected either, not in **Laid out** and not in the list under **Parts**. That is solved too.
+- Electrical: **Laid out** showed an empty picture when all circuits were hidden. It now shows them all again.
+- The buttons to zoom and move the camera did nothing after a very short press on a slow computer.
+- Laid out: the **Take apart** slider said 0% while everything was apart, and the wheel arch liners were flat black shapes.
+
+**Changed**
+- My car: **Yes** and **No** now stand on the line itself, so one click is enough. The interior, wheels, speakers, seat adjustment and month open their choices under the line, with a color dot for each interior.
+- Turning the view is never taken for a click. Only a short press on one spot selects a part.
+- Small and thin parts are easier to hit: a click just beside them counts too.
+- The line of a name now ends on the part itself.
+
+**Checked**
+- Every button, switch, link and list was clicked by a test program with a real mouse pointer, on a computer screen and on a phone screen.
+
 ## 1.9.1 (25 December 2026)
 
 **Solved**

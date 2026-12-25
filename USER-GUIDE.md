@@ -44,14 +44,14 @@ Open the [3D Supra](https://silvertec-belgium.github.io/supra-a90-take-apart/) i
 
 **With the keyboard:** W, A, S and D fly forward, left, back and right. E goes up and Q goes down. Hold Shift to go faster. Escape closes what is open.
 
-A part that you click gets a card with its name, what it does, and its part number and price where we have them. On that card you can take the part off, or show only that part.
+You can click the part itself or its name in the picture. Use a short press: when you hold the button and move, you turn the view. A part that you click gets a card with its name, what it does, and its part number and price where we have them. On that card you can take the part off, or show only that part.
 
 ## 3. Set up your own car
 
 1. Press **Set up my car**.
 2. Choose where the car was sold, Europe or the United States.
 3. Pick your version. The equipment of that version is filled in for you.
-4. Check the list. Tap a line if your car is different, for example because the wheels were changed.
+4. Check the list and change what is different on your car. For most equipment you press **Yes** or **No** on the line. For the interior, wheels, speakers and seat adjustment, press **Change** and choose from the list that opens under it. A line that differs from the factory says "Changed by you".
 5. Choose your paint, and the month in which the car was built if you know it.
 
 ![My car, with the equipment of the version filled in](docs/guide-mine.jpg)
