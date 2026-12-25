@@ -34,6 +34,18 @@ All pictures are made in the app itself. You choose the place, the light and the
 | **Engine** | **Transmission** |
 | ![The six-cylinder engine in separate pieces](docs/engine-exploded.jpg) | ![The 8-speed automatic in separate pieces, with the propeller shaft and the differential](docs/gearbox-exploded.jpg) |
 
+**Cutaway and rolling chassis**
+
+**Cutaway** slices the car open along a line you choose. **Rolling chassis** leaves out the body panels and the interior, and keeps everything the car stands and drives on.
+
+| Cutaway, lengthwise | Cutaway, with the engine and gearbox cut open too |
+|---|---|
+| ![White Supra sliced lengthwise, with red cut edges](docs/cutaway.jpg) | ![The engine and the gearbox cut open in the car](docs/cutaway-engine.jpg) |
+| **Cutaway, from above** | **Rolling chassis** |
+| ![Blue Supra without its upper half, seen from above](docs/cutaway-top.jpg) | ![The bare lower body with the engine, gearbox, suspension, steering, brakes and wheels](docs/rolling-chassis.jpg) |
+| **Rolling chassis in separate pieces** | **How to choose where to cut** |
+| ![All parts of the rolling chassis apart](docs/rolling-chassis-exploded.jpg) | ![The cutaway on the screen, with the buttons and the slider](docs/guide-cut.jpg) |
+
 **A repair job, step by step**
 
 Every step takes the right parts off, and shows the torques, the part numbers and what to replace. A tag tells [where the step comes from](#where-the-repair-jobs-come-from).
@@ -82,7 +94,17 @@ It works in recent versions of Firefox, Chrome, Edge and Safari, on a computer, 
 
 **3. Set up your car.** Click **Set up my car**, choose Europe or the United States, and pick your version. The equipment is filled in for you, and you can change every line. The picture, the part numbers, the workshop and the prices follow.
 
-**4. Choose what you want to see.** The buttons above the picture switch between the whole car, the engine, the gearbox, the running gear and the electrical system. The tabs do the rest:
+**4. Choose what you want to see.** The buttons above the picture switch between these views:
+
+| Button | What you see |
+|---|---|
+| **Whole car** | The complete car |
+| **Cutaway** | The car sliced open lengthwise, crosswise or from above. A slider decides where. |
+| **Rolling chassis** | The bare lower body with the engine, gearbox, suspension, steering, brakes and wheels |
+| **Running gear** | Only the suspension, steering, brakes, drive shafts and wheels |
+| **Engine**, **Gearbox**, **Electrical** | Only that section |
+
+The tabs do the rest:
 
 | Tab | What you do there |
 |---|---|

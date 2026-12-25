@@ -2,6 +2,18 @@
 
 What is new in each version of the [3D Supra](https://silvertec-belgium.github.io/supra-a90-take-apart/). The newest version is at the top.
 
+## 2.0 (26 December 2026)
+
+**New**
+- **Cutaway**, a new view above the picture. It slices the car open lengthwise, crosswise or from above. With a slider you choose where, and the cut edges are painted, as on a show car. You can look at the other half, and also cut the engine, the gearbox and the wheels open.
+- **Rolling chassis**, a new view above the picture. It shows the bare lower body with the engine, gearbox, exhaust, fuel tank, suspension, steering, brakes and wheels, without the panels and the interior. See-through, Exploded and Laid out work here too, and everything moves when you start the engine and steer.
+- The lower body is new in the 3D car: the front rails, the front crossmember, the bulkhead, the floor with its tunnel, the sills, the rear rails, the rear wheel houses and the rear panel. You can click each of them for its part number and price.
+
+**Changed**
+- **Nitro Yellow** is now the warm, deep yellow of the real car, matched to photos of one. It used to look like lemon yellow.
+- The small "TOYOTA" at the back sits a little higher, so it no longer touches the word "Supra".
+- The README and the user guide explain the new views, with pictures.
+
 ## 1.9.2 (25 December 2026)
 
 **Solved**

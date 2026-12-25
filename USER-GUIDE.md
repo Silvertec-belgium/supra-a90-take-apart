@@ -26,7 +26,7 @@ Open the [3D Supra](https://silvertec-belgium.github.io/supra-a90-take-apart/) i
 ![The screen with the car on the left and the tabs on the right](docs/guide-view.jpg)
 
 - **Top right:** set up your own car, take the tour, switch between a light and a dark screen, and open the help.
-- **Above the picture:** choose the whole car, the engine, the gearbox, the running gear or the electrical system.
+- **Above the picture:** choose the whole car, the [cutaway](#cutaway-slice-the-car-open), the [rolling chassis](#rolling-chassis-the-car-without-its-body), the running gear, the engine, the gearbox or the electrical system.
 - **Right side:** six tabs with everything you can do. On a phone they are at the bottom.
 - **In the picture, bottom right:** buttons to zoom, to move the camera, to go back to the first view and to hide all controls.
 
@@ -87,13 +87,50 @@ The page starts with a European 3.0 from 2019 with left-hand drive, model code D
 
 ![All parts laid out on the floor](docs/guide-layout.jpg)
 
-This also works for one section. Choose **Engine**, **Gearbox** or **Running gear** above the picture, and then **Exploded**.
+This also works for one section. Choose **Engine**, **Gearbox**, **Running gear** or **Rolling chassis** above the picture, and then **Exploded**.
 
 | Engine | Transmission |
 |---|---|
 | ![The engine in separate pieces](docs/engine-exploded.jpg) | ![The transmission in separate pieces](docs/gearbox-exploded.jpg) |
 
 **Show part names** puts names next to the parts. **Add part numbers** adds the numbers. **Put everything back** makes the car whole again.
+
+### Cutaway: slice the car open
+
+Choose **Cutaway** above the picture. The car is sliced open like a show car, so you look straight into the engine bay, the interior and the luggage space. The cut edges are painted red, or white when the car itself is red.
+
+![The cutaway on the screen, with the buttons and the slider](docs/guide-cut.jpg)
+
+| Under **Cut the car** | What it does |
+|---|---|
+| **Lengthwise** | Cuts from the front to the back, and takes the left side away |
+| **Crosswise** | Cuts from left to right, and takes the front away |
+| **From above** | Cuts flat, and takes the top away |
+| **Where to cut** | Slide to move the cut through the car |
+| **Show the other half** | Keeps the other side, and takes away the side you were looking at |
+| **Cut the engine, gearbox and wheels too** | Normally these stay whole, as on a real show car. Switch this on to look inside them as well. |
+
+| Everything cut open | From above |
+|---|---|
+| ![The engine and the gearbox cut open in the car](docs/cutaway-engine.jpg) | ![Blue Supra without its upper half, seen from above](docs/cutaway-top.jpg) |
+
+You can still click a part for its name, number and price, start the engine and change the place or the color. The buttons Assembled, See-through, Exploded and Laid out are not there in this view. They come back when you choose another one. The first time, the button can say "Cutting…" for a moment.
+
+### Rolling chassis: the car without its body
+
+Choose **Rolling chassis** above the picture. You see the complete base that the car stands and drives on: the bare lower body, the engine and gearbox, the exhaust, the fuel tank, the suspension, the steering, the brakes and the wheels.
+
+![The rolling chassis on the screen](docs/guide-rolling.jpg)
+
+**See-through**, **Exploded** and **Laid out** work here too. Under **Drive** you can start the engine, change gear and steer, and watch everything move.
+
+| In the garage | In separate pieces |
+|---|---|
+| ![The bare lower body with the engine, gearbox, suspension, steering, brakes and wheels](docs/rolling-chassis.jpg) | ![All parts of the rolling chassis apart](docs/rolling-chassis-exploded.jpg) |
+
+**Good to know:** a real Supra has no separate frame. Its body is one welded shell that carries everything, so Toyota never builds it like this. This view shows the lower part of that shell, simplified, without the panels around it. **Running gear** shows even less: only the suspension, steering, brakes, drive shafts and wheels.
+
+### Look from inside or outside
 
 **Camera** starts with two buttons that move you in and out of the car. The highlighted one shows where you are now:
 
