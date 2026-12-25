@@ -6,7 +6,6 @@ What is new in each version of the [3D Supra](https://silvertec-belgium.github.i
 
 **Added**
 - A form to [report a problem](https://github.com/Silvertec-belgium/supra-a90-take-apart/issues/new?template=report-a-problem.yml), such as something that doesn't work, a part that looks wrong or a number that is not correct.
-- Every version is now also a [release](https://github.com/Silvertec-belgium/supra-a90-take-apart/releases), with a zip file to download.
 
 **Changed**
 - "Request a feature" is now "Share an idea". It is also for things that could look or work better.

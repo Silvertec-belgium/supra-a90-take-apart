@@ -178,11 +178,7 @@ There are no accounts, cookies or trackers in the page. Your settings and your o
 
 ## Run it offline
 
-1. Open the [newest release](https://github.com/Silvertec-belgium/supra-a90-take-apart/releases/latest).
-2. Under **Assets**, download the file that starts with `supra-a90-take-apart`.
-3. Extract the zip and double-click `index.html`.
-
-Older versions are in the [list of releases](https://github.com/Silvertec-belgium/supra-a90-take-apart/releases), and the [changelog](CHANGELOG.md) tells what changed.
+Click **Code**, then **Download ZIP**. Extract the zip and double-click `index.html`. The [changelog](CHANGELOG.md) tells what changed in each version.
 
 ## Terms of use and credits
 
