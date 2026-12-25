@@ -41,6 +41,7 @@ output{font-weight:400;color:var(--soft);font-variant-numeric:tabular-nums}outpu
 .seg{display:flex;gap:2px;padding:3px;background:var(--fill);border-radius:12px}.seg button{flex:1 1 auto;padding:6px 8px;background:none;border-radius:9px;white-space:nowrap;font-size:14px}
 .seg button[aria-pressed=true]{background:var(--thumb);color:var(--ink);font-weight:600;box-shadow:0 1px 4px var(--shade)}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
+#inside{display:grid;gap:6px}#inside button{display:flex;align-items:center;gap:10px;text-align:left;padding:9px 12px}#inside i{flex:none;width:22px;height:22px;border-radius:50%;box-shadow:inset 0 0 0 1px rgba(128,128,128,.45)}#insidego{margin-top:12px}#insideno{font-weight:500;color:var(--ink)}#insideno:empty{display:none}#place [aria-busy]{opacity:.7}
 .gears{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}.gears button{padding:8px 0;font-size:16px}
 .switch{display:flex;align-items:center;justify-content:space-between;width:100%;margin-top:6px;padding:0;background:none!important;color:var(--ink)!important;text-align:left}
 .switch::after{content:"";width:46px;height:28px;border-radius:14px;background:radial-gradient(circle at 14px 14px,#fff 10.5px,#0000 11.5px) var(--track);transition:background-position .15s}.switch[aria-pressed=true]::after{background:radial-gradient(circle at 32px 14px,var(--bg) 10.5px,#0000 11.5px) var(--ink)}

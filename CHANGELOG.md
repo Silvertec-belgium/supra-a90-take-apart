@@ -2,6 +2,22 @@
 
 What is new in each version of the [3D Supra](https://silvertec-belgium.github.io/supra-a90-take-apart/). The newest version is at the top.
 
+## 1.7 (25 December 2026)
+
+**Added**
+- View, Place: five new places next to the car park, each with its own lights: **Garage**, **City street**, **Race track**, **Mountain road** and **Coast**. They change with the time of day.
+- Wet streets and the polished garage floor mirror the car and the lights. The paint reflects the place around the car.
+- Paint, Interior: six interiors that Toyota sold, with the years and versions that had them.
+- A detailed [user guide](USER-GUIDE.md) with pictures, and a gallery in the README.
+
+**Changed**
+- The car now starts with the black interior that was standard in Belgium in 2019. Before, it had the red interior of the A90 Edition. The stitching on the steering wheel is now light gray.
+- Better light inside the car, so that black looks black.
+- The page remembers the place and the interior you chose.
+
+**Corrected in the 3D car**
+- The painted back wall of the luggage bay is now covered, as on the real car.
+
 ## 1.6.1 (25 December 2026)
 
 **Corrected in the 3D car**

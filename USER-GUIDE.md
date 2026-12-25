@@ -1,0 +1,198 @@
+# User guide
+
+Everything you can do in the [3D Supra](https://silvertec-belgium.github.io/supra-a90-take-apart/), screen by screen. For a short version, see the [README](README.md#user-guide).
+
+**In this guide**
+
+1. [Start](#1-start)
+2. [Move around the car](#2-move-around-the-car)
+3. [Set up your own car](#3-set-up-your-own-car)
+4. [View: take it apart, choose a place and the light](#4-view-take-it-apart-choose-a-place-and-the-light)
+5. [Controls: doors, lights and the lift](#5-controls-doors-lights-and-the-lift)
+6. [Drive: engine, gears and slow motion](#6-drive-engine-gears-and-slow-motion)
+7. [Paint: colors and the interior](#7-paint-colors-and-the-interior)
+8. [Parts: single parts, part numbers and prices](#8-parts-single-parts-part-numbers-and-prices)
+9. [Electrical: follow the wiring](#9-electrical-follow-the-wiring)
+10. [Workshop: strip, find, repair and order](#10-workshop-strip-find-repair-and-order)
+11. [Phone and tablet](#11-phone-and-tablet)
+12. [Something doesn't work?](#12-something-doesnt-work)
+
+> Please read the [disclaimer](README.md#disclaimer) before you work on a real car. This is a hobby project, not a repair manual.
+
+## 1. Start
+
+Open the [3D Supra](https://silvertec-belgium.github.io/supra-a90-take-apart/) in a recent version of Firefox, Chrome, Edge or Safari. The first load takes a moment, because the whole car is about 10 MB. There is nothing to install and you don't need an account.
+
+![The screen with the car on the left and the tabs on the right](docs/guide-view.jpg)
+
+- **Top right:** set up your own car, take the tour, switch between a light and a dark screen, and open the help.
+- **Above the picture:** choose the whole car, the engine, the gearbox, the running gear or the electrical system.
+- **Right side:** six tabs with everything you can do. On a phone they are at the bottom.
+- **In the picture, bottom right:** buttons to zoom, to move the camera, to go back to the first view and to hide all controls.
+
+**New here?** Press **Take the tour**. It explains step by step how the engine, the gearbox and the running gear work, while they move in front of you.
+
+## 2. Move around the car
+
+| | Mouse | Touch |
+|---|---|---|
+| Turn | Drag | One finger |
+| Zoom | Scroll wheel, it zooms to the spot you point at | Pinch |
+| Move | Right-click and drag | Two fingers |
+| See what a part is | Click | Tap |
+| Turn around that part | Double-click | Double-tap |
+
+**With the keyboard:** W, A, S and D fly forward, left, back and right. E goes up and Q goes down. Hold Shift to go faster. Escape closes what is open.
+
+A part that you click gets a card with its name, what it does, and its part number and price where we have them. On that card you can take the part off, or show only that part.
+
+## 3. Set up your own car
+
+Press **Set up my car**. Skip what you don't know, you can always come back.
+
+![The settings of My car](docs/guide-mine.jpg)
+
+| Setting | What changes |
+|---|---|
+| **Sold in** | Europe or the United States. The American car has other lamps, side reflectors and no rear fog light. |
+| **Built in** | Parts that were only used before or after that month |
+| **Paint, wheels, interior** | The picture, and the parts that depend on them |
+| **Equipment** | Parts that belong to options, such as the head-up display, the speakers or heated seats |
+
+Parts for other cars stay hidden. Your choices are kept in your own browser and are not sent anywhere. **Start again** clears them.
+
+The page starts with a European 3.0 from 2019 with left-hand drive, model code DB41L-ZRLW.
+
+## 4. View: take it apart, choose a place and the light
+
+**Show it as**
+
+| Button | What you see |
+|---|---|
+| **Assembled** | The car as it is on the road |
+| **See-through** | A faint body, with everything inside it |
+| **Exploded** | All parts apart, each in its own direction. With the slider **Take apart** you decide how far. |
+| **Laid out** | Every part next to each other on the floor |
+
+![All parts laid out on the floor](docs/guide-layout.jpg)
+
+**Show part names** puts names next to the parts. **Add part numbers** adds the numbers. **Put everything back** makes the car whole again.
+
+**Camera** jumps to a fixed view, such as Inside, Engine bay or Underneath. Underneath also lifts the car.
+
+**Place** puts the car somewhere else. Each place has its own lights, and the paint reflects what is around the car.
+
+| Place | What is special |
+|---|---|
+| **Car park** | The quiet one, and the fastest on an older phone |
+| **Garage** | Light hexagons on the ceiling, a neon sign and a polished floor that mirrors the car |
+| **City street** | Neon signs, lit shop windows and puddles that reflect them. Best at night. |
+| **Race track** | Start line, pit boxes, a full stand and floodlights |
+| **Mountain road** | Snowy mountains, pines and a lit tunnel. Try it at dawn. |
+| **Coast** | Palms, strings of lamps, boats and a lighthouse. Made for dusk. |
+
+**Light** sets the time of day: Dawn, Daylight, Dusk or Night. The headlights go on at dusk and at night. **Studio** is a plain, bright background without a place, which is best for looking at parts. When the parts are laid out on the floor, the place steps aside to make room.
+
+| Dawn in the mountains | Dusk at the coast |
+|---|---|
+| ![Blue Supra on a mountain road at dawn](docs/mountain-dawn.jpg) | ![Gray Supra at the coast at dusk](docs/coast-dusk.jpg) |
+
+The first visit to a place takes a moment, because it is built in your browser. If the picture is not smooth on your device, choose **Car park** or **Studio**.
+
+## 5. Controls: doors, lights and the lift
+
+- **Open:** hood, boot, both doors and the windows. **Lift the car** puts it on a two-post lift, so that you can look underneath.
+- **Lights:** headlights, high beam, rear fog light, brake lights, reverse light, hazard lights and both turn signals.
+
+These buttons work on the whole car. If you are looking at the engine, press **Show the whole car** first.
+
+## 6. Drive: engine, gears and slow motion
+
+![The running engine in slow motion](docs/guide-drive.jpg)
+
+1. Press **Start engine**. **Sound** switches the engine sound on.
+2. Move **Throttle** to raise the engine speed.
+3. **Slow motion** decides how slowly you see everything turn. The speeds in the figures stay real.
+4. Choose a **Gear**. In D the car shifts by itself, with 1 to 8 you choose. The text below tells which clutches and brakes in the gearbox are closed.
+5. Under **Road** you can steer and let the wheels drive over bumps, to see the suspension work.
+
+**See what flows through it** shows air, exhaust gas, coolant and more moving through the engine. Choose **Engine** or **Gearbox** above the picture, or **See-through** under View, to look inside while it runs.
+
+## 7. Paint: colors and the interior
+
+Choose a factory color, or mix your own color in a solid, metallic or matte finish. Your last color is remembered.
+
+![The choice of interiors, seen from inside](docs/guide-paint.jpg)
+
+Under **Interior** you choose the seats and trim. **Look inside** takes you to the driver's seat.
+
+| Interior | Which cars had it |
+|---|---|
+| **Black Alcantara and leather** | Standard on the 3.0 in Belgium in 2019, and on the American 3.0 |
+| **Black leather** | Premium Pack in Belgium from 2019, and the American 3.0 Premium |
+| **Red leather** | A90 Edition in Belgium in 2019, American Launch Edition for 2020, and a choice on the American 3.0 Premium for 2022 |
+| **Black and red Alcantara** | Fuji Speedway Edition in Europe for 2020, and the American A91-CF Edition for 2022 |
+| **Black with blue stitching** | Jarama Racetrack Edition in Europe and A91 Edition in America, both 2021 |
+| **Light brown leather** | Later cars with a manual gearbox, such as the American A91-MT Edition for 2023 |
+
+The names and years come from Toyota's own [price list for Belgium of June 2019](https://cdn.uc.assets.prezly.com/bb0a770d-ad9e-43ae-97fa-a0995bac3f07/-/inline/no/toyotapricelistsuprabe062019.pdf), its brochures and its press releases. The exact shades, and which small panels have the second color, are our estimate from photos and the 3D model. The list is not complete: other countries and special editions had their own versions.
+
+## 8. Parts: single parts, part numbers and prices
+
+**On the car** lists the parts you can take off one by one. Search for a word, such as "turbo", or open a group.
+
+**Part numbers** is the catalog, with more than 2,000 parts of the car.
+
+![A drawing with numbers and names of the parts](docs/guide-parts.jpg)
+
+1. Type a name or a number, or open a group.
+2. The drawing shows the parts of that group. It is made from the 3D model, so you can turn it.
+3. Tap a number or a line in the list to see the part number, the price and whether it fits your car.
+4. **Add** puts it on your order list.
+
+**Orange** means that a part can be used only once. Prices are only a guide, see the [disclaimer](README.md#disclaimer).
+
+## 9. Electrical: follow the wiring
+
+Choose **Electrical** above the picture. Every circuit has its own color. Tap a circuit in the list to hide it or to show it, or tap a wire in the picture to see what it is.
+
+![The wiring of the car in colors](docs/guide-elec.jpg)
+
+## 10. Workshop: strip, find, repair and order
+
+**Strip** takes the whole car, or one section, apart in layers from the outside to the inside. You can also see a section exploded or laid out.
+
+**Find** shows where things are. The rest of the car becomes a faint outline. You can find earth points, fuses, control units, wiring, sensors, airbags, pipes, body materials and more.
+
+![The list of things you can find](docs/guide-find.jpg)
+
+**Jobs** explains 40 repairs step by step.
+
+![A step of the oil change with the part and the torque](docs/guide-job.jpg)
+
+1. Choose a job. With the buttons above the list you see only the jobs from one source.
+2. Go through the steps with the arrows above the picture. The parts of that step come off.
+3. Each step shows its torques and the parts to replace.
+4. The last step puts everything back, with the new single-use parts in orange.
+
+A tag shows whether a job comes from Toyota's repair manual, is written by AI, or has a tip from another owner. [What the tags mean](README.md#where-the-repair-jobs-come-from). Did you do the job yourself? Press **Share your own tip** in that step.
+
+**Order** is your list of part numbers. You can copy it or print it, and take it to your dealer. It stays in your own browser.
+
+## 11. Phone and tablet
+
+<img src="docs/guide-phone.jpg" alt="The page on a phone" width="260">
+
+- The tabs are at the bottom of the screen. Pull the panel down with the small bar above it to see more of the car.
+- The button with four arrows in the picture opens arrow buttons to move the camera.
+- The button at the bottom right of the picture hides all controls.
+
+## 12. Something doesn't work?
+
+| What you see | What to do |
+|---|---|
+| "This page needs WebGL" | Turn on hardware acceleration in your browser, or try another browser |
+| An old version | Reload the page with Ctrl+F5. The version number is at the bottom of the help. |
+| It is slow | Choose Car park or Studio, close other tabs, and switch off part names |
+| A part is missing | Press **Put everything back** under View, and look under **My car** whether the part is hidden for your car |
+| Something is wrong or missing | [Tell us with this form](https://github.com/Silvertec-belgium/supra-a90-take-apart/issues/new?template=request-a-feature.yml) |

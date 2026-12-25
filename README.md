@@ -4,17 +4,41 @@ Take a Toyota GR Supra apart in your browser. This is an interactive 3D model of
 
 ### [▶ Open the 3D Supra](https://silvertec-belgium.github.io/supra-a90-take-apart/)
 
-It is free for **non-commercial use**, and there is nothing to install. See [what is new](CHANGELOG.md).
+It is free for **non-commercial use**, and there is nothing to install. Read the [user guide](USER-GUIDE.md) or see [what is new](CHANGELOG.md).
 
 > **Please note:** this is a hobby project, not a Toyota product and not a repair manual. Shapes, part numbers, prices, torques and repair steps can be wrong. Read the [disclaimer](#disclaimer) before you work on a car.
 
-[![Red GR Supra in the 3D viewer](docs/car.jpg)](https://silvertec-belgium.github.io/supra-a90-take-apart/)
+[![Red GR Supra in a city street at night](docs/car.jpg)](https://silvertec-belgium.github.io/supra-a90-take-apart/)
 
-| Engine | Electrical system | Exploded view |
-|---|---|---|
-| ![The engine on its own](docs/engine.jpg) | ![The wiring of the whole car in colors](docs/electrical.jpg) | ![The car in separate pieces](docs/exploded.jpg) |
+## Gallery
+
+All pictures are made in the app itself. You choose the place, the light and the color.
+
+| Mountain road, dawn | Coast, dusk |
+|---|---|
+| ![Blue Supra on a mountain road at dawn](docs/mountain-dawn.jpg) | ![Gray Supra at the coast at dusk](docs/coast-dusk.jpg) |
+| **Race track, dusk** | **City street, dawn** |
+| ![White Supra on the start line at dusk](docs/track-dusk.jpg) | ![White Supra in a wet city street at dawn](docs/city-dawn.jpg) |
+| **Garage, daylight** | **Mountain road, night** |
+| ![Yellow Supra in the garage](docs/garage-day.jpg) | ![Silver Supra in front of a lit tunnel](docs/mountain-night.jpg) |
+| **Coast, dawn** | **Coast, night** |
+| ![Red Supra at the coast at dawn](docs/coast-dawn.jpg) | ![Red Supra at the coast at night](docs/coast-night.jpg) |
+| **Mountain road, daylight** | **Car park, dusk** |
+| ![Red Supra near snowy mountains](docs/mountain-day.jpg) | ![Red Supra on the car park at dusk](docs/carpark-dusk.jpg) |
+
+**Inside and underneath the skin**
+
+| Black interior | Seats |
+|---|---|
+| ![The dashboard and the black interior](docs/inside.jpg) | ![The black sport seats](docs/seats.jpg) |
+| **Exploded in the garage** | **Exploded** |
+| ![The car in separate pieces in the garage](docs/garage-exploded.jpg) | ![The car in separate pieces](docs/exploded.jpg) |
+| **Engine** | **Electrical system** |
+| ![The engine on its own](docs/engine.jpg) | ![The wiring of the whole car in colors](docs/electrical.jpg) |
 
 ## User guide
+
+This is the short version. The **[full user guide](USER-GUIDE.md)** explains every screen with pictures.
 
 It works in recent versions of Firefox, Chrome, Edge and Safari, on a computer, tablet or phone. The first load takes a moment, because the whole car is about 10 MB.
 
@@ -36,10 +60,10 @@ It works in recent versions of Firefox, Chrome, Edge and Safari, on a computer, 
 
 | Tab | What you do there |
 |---|---|
-| **View** | Show the car assembled, see-through, exploded or laid out on the floor |
+| **View** | Show the car assembled, see-through, exploded or laid out on the floor. Choose one of six places and the time of day |
 | **Controls** | Open the doors, windows, hood and hatch, switch the lights, and lift the car |
 | **Drive** | Start the engine, change gear and steer, and watch everything move in slow motion |
-| **Paint** | Pick a factory color or mix your own, and change the time of day |
+| **Paint** | Pick a factory color or mix your own, and choose the interior |
 | **Parts** | Take single parts off the car, or look up a part by name or number, with a drawing and a price |
 | **Workshop** | Strip the car, find things, follow repair jobs and keep an order list |
 
