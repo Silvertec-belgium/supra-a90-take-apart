@@ -2,6 +2,26 @@
 
 What is new in each version of the [3D Supra](https://silvertec-belgium.github.io/supra-a90-take-apart/). The newest version is at the top.
 
+## 1.8.5 (25 December 2026)
+
+**Corrected in the Workshop, Strip**
+- Small parts no longer stick out through the panel in front of them. A part that sits behind or inside another part stays out of sight until that other part is off. Before, clips, brackets and foam came through the hood, the bumpers and the trim.
+- Choose such a part in the list to see it anyway: everything around it becomes a faint outline. The list also says what it is behind.
+- The seats: frame, springs, foam, motors and side airbag now fit inside the covers, and the rails stand on the floor. The frame stood in front of the seat.
+- The rear speaker grilles lie on the side trim, with the speakers behind them. They were half sunk into it, and their description was that of an air grille.
+- The floor mats lie on top of the carpet.
+- About 700 other parts moved a few millimeters, up to a few centimeters, because they cut through the part next to them. All ten sections were measured layer by layer, for the European and the American car.
+- The rear bumper cover and the outer mirror glasses were missing. The catalogue lists them for only a few countries, Germany among them and not Belgium. They are back, with the German number and the note "Depends on equipment": ask your dealer to check that number.
+- The Toyota emblems, "Supra" and the GR badge now sit exactly on the paint. They were there twice, or floated in front of the bumper.
+- The moldings and clips along the roof, the seal of the hatch, the third brake light and the number plate lights now follow the body.
+- The distances of the lifted layers and of the exploded view are worked out again with these new places.
+
+**Solved**
+- The name of the Workshop tab was cut off in some browsers.
+
+**Added**
+- The [user guide](USER-GUIDE.md#slow-on-windows-let-the-browser-use-the-graphics-card) explains how to let Windows use the graphics card for Chrome, Edge and Firefox.
+
 ## 1.8.4 (25 December 2026)
 
 **Corrected in the 3D car**

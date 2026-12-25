@@ -186,7 +186,7 @@ Choose **Electrical** above the picture. Every circuit has its own color. Tap a 
 
 ## 10. Workshop: strip, find, repair and order
 
-**Strip** takes the whole car, or one section, apart in layers from the outside to the inside. You can also see a section exploded or laid out.
+**Strip** takes the whole car, or one section, apart in layers from the outside to the inside. You can also see a section exploded or laid out. A small part that sits behind or inside another part stays out of sight until that other part is off. Choose it in the list to see it anyway: everything around it becomes an outline.
 
 **Find** shows where things are. Tap a heading, such as **Electrical**, to open its list. The rest of the car becomes a faint outline. You can find earth points, fuses, control units, wiring, sensors, airbags, pipes, body materials and more.
 
@@ -221,7 +221,36 @@ A tag shows whether a job comes from Toyota's repair manual, is written by AI, o
 |---|---|
 | "This page needs WebGL" | Turn on hardware acceleration in your browser, or try another browser |
 | An old version | Reload the page with Ctrl+F5. The version number is at the bottom of the help. |
-| It is slow | Choose Car park or Studio, close other tabs, and switch off part names |
+| It is slow | Choose Car park or Studio, close other tabs, and switch off part names. On a Windows laptop with two graphics chips, [let the browser use the fast one](#slow-on-windows-let-the-browser-use-the-graphics-card) |
 | A part is missing | Press **Put everything back** under View, and look under **My car** whether the part is hidden for your car |
 | Something is wrong | [Report a problem](https://github.com/Silvertec-belgium/supra-a90-take-apart/issues/new?template=report-a-problem.yml) |
 | Something is missing or could be better | [Share an idea](https://github.com/Silvertec-belgium/supra-a90-take-apart/issues/new?template=request-a-feature.yml) |
+
+### Slow on Windows? Let the browser use the graphics card
+
+Many laptops have two graphics chips: a small one in the processor that saves power, and a faster graphics card. Windows often gives the browser the small one. You can change that for each browser:
+
+1. Close the browser.
+2. Open **Settings**, then **System**, **Display**, **Graphics**. You can also press the Windows key and type "graphics settings".
+3. Look for your browser in the list. If it is not there, click **Add desktop app** and choose the program file. In Windows 10 and older versions of Windows 11, choose **Desktop app** and click **Browse**.
+
+   | Browser | Usual place of the program file |
+   |---|---|
+   | Chrome | `C:\Program Files\Google\Chrome\Application\chrome.exe` |
+   | Edge | `C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe` |
+   | Firefox | `C:\Program Files\Mozilla Firefox\firefox.exe` |
+
+4. Click the browser in the list. Set **GPU preference** to **High performance**. In Windows 10 and older versions of Windows 11, click **Options**, choose **High performance** and click **Save**.
+5. Start the browser again and open the car.
+
+Also check that the browser itself may use the graphics card:
+
+- **Chrome**: Settings, System, **Use graphics acceleration when available**
+- **Edge**: Settings, System and performance, **Use graphics acceleration when available**
+- **Firefox**: Settings, General, Performance, **Use recommended performance settings**
+
+Good to know:
+
+- This only helps if the computer has two graphics chips. The Graphics page shows the name of the chip next to **High performance**.
+- The laptop uses more power this way, so keep the charger plugged in.
+- Names can differ a little between versions of Windows and the browsers.
