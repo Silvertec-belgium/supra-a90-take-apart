@@ -83,7 +83,7 @@ The page starts with a European 3.0 from 2019 with left-hand drive, model code D
 | **Assembled** | The car as it is on the road |
 | **See-through** | A faint body, with everything inside it |
 | **Exploded** | All parts apart, each in its own direction. With the slider **Take apart** you decide how far. |
-| **Laid out** | Every part next to each other on the floor |
+| **Laid out** | Every part next to each other on the floor, in the place you chose |
 
 ![All parts laid out on the floor](docs/guide-layout.jpg)
 
@@ -97,7 +97,7 @@ This also works for one section. Choose **Engine**, **Gearbox** or **Running gea
 
 **Camera** starts with two buttons that move you in and out of the car. The highlighted one shows where you are now:
 
-- **Look from inside** takes you to the driver's seat.
+- **Look from inside** takes you to the driver's seat. In the exploded car the camera rises with the dashboard and the seats, so you still look at the interior, also while you move the slider.
 - **Look from outside** brings you back to the spot where you were before.
 
 The buttons below them jump to a fixed view, such as Front, Engine bay or Underneath. Underneath also lifts the car.
@@ -113,13 +113,13 @@ The buttons below them jump to a fixed view, such as Front, Engine bay or Undern
 | **Mountain road** | Snowy mountains, pines and a lit tunnel. Try it at dawn. |
 | **Coast** | Palms, strings of lamps, boats and a lighthouse. Made for dusk. |
 
-**Light** sets the time of day: Dawn, Daylight, Dusk or Night. The headlights go on at dusk and at night. **Studio** is a plain, bright background without a place, which is best for looking at parts. When the parts are laid out on the floor, the place steps aside to make room.
+**Light** sets the time of day: Dawn, Daylight, Dusk or Night. The headlights go on at dusk and at night. **Studio** is a plain, bright background without a place, which is best for looking at parts. The place you chose stays marked meanwhile. The car goes back to it when you choose another light, or **Studio** once more.
 
 | Dawn in the mountains | Dusk at the coast |
 |---|---|
 | ![Blue Supra on a mountain road at dawn](docs/mountain-dawn.jpg) | ![Gray Supra at the coast at dusk](docs/coast-dusk.jpg) |
 
-The first visit to a place takes a moment, because it is built in your browser. If the picture is not smooth on your device, choose **Car park** or **Studio**.
+The first visit to a place takes a moment, because it is built in your browser. The page prepares as much as it can while you do nothing. The button says "Building…" while it is busy, and you can keep looking around. If the picture is not smooth on your device, choose **Car park** or **Studio**.
 
 **Picture quality** decides how much work your device has to do:
 

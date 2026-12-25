@@ -173,3 +173,5 @@ dialog p+h2{margin-top:22px}dialog a{color:inherit}
 .ask{margin:14px 0 0;font-size:14px}.ask a{display:inline-block;padding:10px 0;color:var(--ink);font-weight:600}
 #sview{margin:0 0 18px}
 #slowhint{left:14px;bottom:14px;display:flex;align-items:flex-start;gap:6px;max-width:min(400px,calc(100% - 100px));padding:10px 6px 10px 16px;border-radius:12px;font-size:14px;line-height:1.45;z-index:3}#slowhint[hidden]{display:none}#slowhint p{margin:4px 0}#slowhint b{display:block}#slowhint a{color:inherit;font-weight:600}
+/* the studio is on: the chosen place waits */
+#place.rest button[aria-pressed=true]{background:var(--fill);color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}

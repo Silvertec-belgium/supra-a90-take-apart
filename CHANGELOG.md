@@ -2,6 +2,15 @@
 
 What is new in each version of the [3D Supra](https://silvertec-belgium.github.io/supra-a90-take-apart/). The newest version is at the top.
 
+## 1.9.1 (25 December 2026)
+
+**Solved**
+- The first change of **Place** made the page stand still for a long time. Only the chosen place was built, but the browser also had to prepare all the paint, glass and metal of the car again. That is no longer needed, and the rest is prepared in the background while you do nothing.
+- The same for the first time you chose **See-through**, **Exploded** or **Laid out**.
+- **Laid out** stays in the place you chose. It went back to the car park. The garage ceiling and the guard rail of the mountain road step aside, and parts lie on top of a sidewalk.
+- **Studio** keeps your place marked. Choose another light, or Studio once more, and the car is back where it was, in the light it had.
+- **Look from inside** in the exploded car put the camera in the middle of loose parts. It now rises with the dashboard and the seats, at every position of the slider. You also stay inside when you change between Assembled, See-through and Exploded.
+
 ## 1.9 (25 December 2026)
 
 **Faster on simpler laptops and phones**
