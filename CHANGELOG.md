@@ -2,6 +2,11 @@
 
 What is new in each version of the [3D Supra](https://silvertec-belgium.github.io/supra-a90-take-apart/). The newest version is at the top.
 
+## 1.5.1 (25 December 2026)
+
+**Corrected**
+- Controls, Lights: the buttons for the reverse light and the rear fog light have an icon again, instead of the word "undefined".
+
 ## 1.5 (25 December 2026)
 
 **Added**
