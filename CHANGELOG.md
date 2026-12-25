@@ -2,6 +2,23 @@
 
 What is new in each version of the [3D Supra](https://silvertec-belgium.github.io/supra-a90-take-apart/). The newest version is at the top.
 
+## 1.8.3 (25 December 2026)
+
+**Corrected in the 3D car**
+- The gap between the hood and the front bumper is even. The inside of the hood stuck out through its front edge.
+- The cover beside the engine on the passenger side looked broken up. It now looks the same as on the driver side.
+- The black strip around the right side windows is whole again. Body color covered parts of it.
+- The rear fog and reversing lamp is made of twenty real-looking LEDs, each with a chip, a small reflector and a glass dome. They are no longer see-through.
+
+**Changed**
+- **Look from outside** and **Look from inside** moved from Paint to View, under Camera.
+- Workshop, Jobs: **Back** and **Next step** have a fixed place above the instructions. They no longer move up and down with the length of a step.
+- Workshop, Jobs and Find: the headings, such as Mechanical and Electrical, fold open and closed. They start closed, and stay the way you left them when you come back from a job.
+
+**Solved**
+- Parts: after you had chosen Engine, Gearbox or Running gear, the list showed only a few groups and the rest of the car could not be chosen. The list now always holds all parts.
+- Parts: a part that is hidden inside the car now becomes visible when you choose it in the list.
+
 ## 1.8.2 (25 December 2026)
 
 **Changed**

@@ -95,7 +95,12 @@ This also works for one section. Choose **Engine**, **Gearbox** or **Running gea
 
 **Show part names** puts names next to the parts. **Add part numbers** adds the numbers. **Put everything back** makes the car whole again.
 
-**Camera** jumps to a fixed view, such as Inside, Engine bay or Underneath. Underneath also lifts the car.
+**Camera** starts with two buttons that move you in and out of the car. The highlighted one shows where you are now:
+
+- **Look from inside** takes you to the driver's seat.
+- **Look from outside** brings you back to the spot where you were before.
+
+The buttons below them jump to a fixed view, such as Front, Engine bay or Underneath. Underneath also lifts the car.
 
 **Place** puts the car somewhere else. Each place has its own lights, and the paint reflects what is around the car.
 
@@ -141,10 +146,7 @@ Choose a factory color, or mix your own color in a solid, metallic or matte fini
 
 ![The choice of interiors, seen from inside](docs/guide-paint.jpg)
 
-Under **Interior** you choose the seats and trim. Two buttons above the list move you in and out of the car, and the light one shows where you are now:
-
-- **Look from inside** takes you to the driver's seat.
-- **Look from outside** brings you back to the spot where you were before.
+Under **Interior** you choose the seats and trim. To see them from the driver's seat, choose **Look from inside** under **View**.
 
 | Interior | Which cars had it |
 |---|---|
@@ -159,7 +161,7 @@ The names and years come from Toyota's own [price list for Belgium of June 2019]
 
 ## 8. Parts: single parts, part numbers and prices
 
-**On the car** lists the parts you can take off one by one. Search for a word, such as "turbo", or open a group.
+**On the car** lists the parts you can take off one by one. Search for a word, such as "turbo", or open a group. Tap a part to see it on the car: the hood opens or the body turns see-through when the part is hidden. The list always holds all parts. If you are looking at the engine and choose a door, the whole car comes back.
 
 **Part numbers** is the catalog, with more than 2,000 parts of the car.
 
@@ -186,7 +188,7 @@ Choose **Electrical** above the picture. Every circuit has its own color. Tap a 
 
 **Strip** takes the whole car, or one section, apart in layers from the outside to the inside. You can also see a section exploded or laid out.
 
-**Find** shows where things are. The rest of the car becomes a faint outline. You can find earth points, fuses, control units, wiring, sensors, airbags, pipes, body materials and more.
+**Find** shows where things are. Tap a heading, such as **Electrical**, to open its list. The rest of the car becomes a faint outline. You can find earth points, fuses, control units, wiring, sensors, airbags, pipes, body materials and more.
 
 ![The list of things you can find](docs/guide-find.jpg)
 
@@ -194,9 +196,9 @@ Choose **Electrical** above the picture. Every circuit has its own color. Tap a 
 
 ![A step of the brake job: the pads come out, with their part numbers](docs/job-brakes.jpg)
 
-1. Choose a job. With the buttons above the list you see only the jobs from one source.
-2. Go through the steps with the arrows above the picture. The parts of that step come off.
-3. Each step shows its torques and the parts to replace.
+1. Tap **Mechanical**, **Bodywork** or **Electrical** to open that list, and choose a job. With the buttons above the lists you see only the jobs from one source.
+2. Go through the steps with **Back** and **Next step**. They stay in the same place above the instructions, also when you scroll. The arrows above the picture do the same. The parts of that step come off.
+3. Each step shows its torques and the parts to replace. Below it is the list of all steps, where you can jump to another one.
 4. The last step puts everything back, with the new single-use parts in orange.
 
 A tag shows whether a job comes from Toyota's repair manual, is written by AI, or has a tip from another owner. [What the tags mean](README.md#where-the-repair-jobs-come-from). Did you do the job yourself? Press **Share your own tip** in that step.
