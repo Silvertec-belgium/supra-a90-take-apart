@@ -48,18 +48,29 @@ A part that you click gets a card with its name, what it does, and its part numb
 
 ## 3. Set up your own car
 
-Press **Set up my car**. Skip what you don't know, you can always come back.
+1. Press **Set up my car**.
+2. Choose where the car was sold, Europe or the United States.
+3. Pick your version. The equipment of that version is filled in for you.
+4. Check the list. Tap a line if your car is different, for example because the wheels were changed.
+5. Choose your paint, and the month in which the car was built if you know it.
 
-![The settings of My car](docs/guide-mine.jpg)
+![My car, with the equipment of the version filled in](docs/guide-mine.jpg)
 
-| Setting | What changes |
-|---|---|
-| **Sold in** | Europe or the United States. The American car has other lamps, side reflectors and no rear fog light. |
-| **Built in** | Parts that were only used before or after that month |
-| **Paint, wheels, interior** | The picture, and the parts that depend on them |
-| **Equipment** | Parts that belong to options, such as the head-up display, the speakers or heated seats |
+| Version | Sold in | What it has |
+|---|---|---|
+| 3.0 | Europe, from 2019 | Black Alcantara, 10 speakers. Called Sport in Belgium. |
+| 3.0 with Premium Pack | Europe, from 2019 | Black leather, JBL sound with 12 speakers, head-up display, wireless phone charger |
+| A90 Edition | Europe, 2019 | As the Premium Pack, with matte gray paint, matte black wheels and red leather |
+| Jarama Racetrack Edition | Europe, 2021 | Blue paint, matte black wheels, blue stitching |
+| 3.0 | United States, from 2020 | Black Alcantara, 10 speakers |
+| 3.0 Premium | United States, from 2020 | Black leather, JBL sound, head-up display, wireless phone charger |
+| Launch Edition | United States, 2020 | As the 3.0 Premium, with red mirrors and matte black wheels |
+| A91 Edition | United States, 2021 | Blue stitching, matte black wheels, JBL sound |
+| A91-CF Edition | United States, 2022 | Black and red Alcantara, carbon parts, matte black wheels |
 
-Parts for other cars stay hidden. Your choices are kept in your own browser and are not sent anywhere. **Start again** clears them.
+Not in the list, or not sure? Choose **I don't know, or another version** and fill in what you know. The versions come from Toyota's own press releases and price lists, but the equipment can differ from country to country. The four-cylinder 2.0 is not in this model.
+
+Parts for other cars stay hidden. Your choices are kept in your own browser and are not sent anywhere. **Start again** clears them. **Change** at the top lets you pick another version.
 
 The page starts with a European 3.0 from 2019 with left-hand drive, model code DB41L-ZRLW.
 

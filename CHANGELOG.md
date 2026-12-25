@@ -2,6 +2,17 @@
 
 What is new in each version of the [3D Supra](https://silvertec-belgium.github.io/supra-a90-take-apart/). The newest version is at the top.
 
+## 1.8 (25 December 2026)
+
+**Added**
+- **My car**: pick your version, for example "3.0 with Premium Pack" or "A90 Edition", and the equipment is filled in for you. Tap a line if your car is different. There are nine versions of the 3.0, four from Europe and five from the United States.
+- The factory color Horizon Blue (D09) of 2021, which is called Refraction in the United States.
+
+**Changed**
+- **Sharper picture**: when the picture stands still, it is drawn again at full sharpness. Thin lines, such as the gaps between the panels, no longer look broken on a phone.
+- The interior and the speakers now have plain names in place of codes. The question about the upholstery code is gone, because the code follows from the interior.
+- The choice of 4 speakers is gone, because only the 2.0 had them.
+
 ## 1.7 (25 December 2026)
 
 **Added**

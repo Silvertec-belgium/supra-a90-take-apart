@@ -80,7 +80,7 @@ It works in recent versions of Firefox, Chrome, Edge and Safari, on a computer, 
 
 **2. Take the tour.** The button at the top right shows how the car works in a few minutes. It is a good place to start.
 
-**3. Set up your car.** Click **Set up my car** and choose Europe or the United States, the paint, the wheels and the equipment. The picture, the part numbers, the workshop and the prices follow. Skip what you don't know.
+**3. Set up your car.** Click **Set up my car**, choose Europe or the United States, and pick your version. The equipment is filled in for you, and you can change every line. The picture, the part numbers, the workshop and the prices follow.
 
 **4. Choose what you want to see.** The buttons above the picture switch between the whole car, the engine, the gearbox, the running gear and the electrical system. The tabs do the rest:
 
