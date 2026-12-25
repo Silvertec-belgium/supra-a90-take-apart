@@ -1,0 +1,52 @@
+name: Request a feature
+description: Ask for something new, or tell us what is not right yet. You can add photos.
+title: "[Request] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping to make the 3D Supra better!
+        Everything you post here is public, so leave out private things such as your address, license plate or chassis number.
+  - type: textarea
+    id: wish
+    attributes:
+      label: What would you like?
+      description: Describe it in your own words. One request per form works best.
+      placeholder: "For example: show how the active differential works"
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Which part of the car is it about?
+      multiple: true
+      options:
+        - Body, doors and paint
+        - Interior
+        - Engine
+        - Gearbox and differential
+        - Cooling and air conditioning
+        - Suspension, steering and wheels
+        - Brakes
+        - Lights, wiring and electronics
+        - Part numbers and prices
+        - Workshop and repair jobs
+        - The page itself
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: car
+    attributes:
+      label: Your car
+      description: Only if it matters for your request. For example the country, the year, and the engine.
+      placeholder: "For example: Belgium, 2019, 3.0 automatic"
+  - type: upload
+    id: photos
+    attributes:
+      label: Photos
+      description: Drag your photos here, or click to choose them. Only use photos that you took yourself or may share.
+    validations:
+      required: false
+      accept: ".png,.jpg,.jpeg,.gif,.webp,.mp4,.mov"
