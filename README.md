@@ -4,7 +4,9 @@ Take a Toyota GR Supra apart in your browser. This is an interactive 3D model of
 
 ### [▶ Open the 3D Supra](https://silvertec-belgium.github.io/supra-a90-take-apart/)
 
-It is free, and there is nothing to install.
+It is free for **non-commercial use**, and there is nothing to install. See [what is new](CHANGELOG.md).
+
+> **Please note:** this is a hobby project, not a Toyota product and not a repair manual. Shapes, part numbers, prices, torques and repair steps can be wrong. Read the [disclaimer](#disclaimer) before you work on a car.
 
 [![Red GR Supra in the 3D viewer](docs/car.jpg)](https://silvertec-belgium.github.io/supra-a90-take-apart/)
 
@@ -43,7 +45,7 @@ It works in recent versions of Firefox, Chrome, Edge and Safari, on a computer, 
 
 **5. Work in the workshop.**
 
-- **Strip** takes the car, or one section of it, apart layer by layer.
+- **Strip** takes the car, or one section of it, apart layer by layer. Switch to **Exploded** or **Laid out** to see all its parts at once, and tap a part for its name and number.
 - **Find** shows where things are: earth points, fuses, control units, sensors, pipes and wiring.
 - **Jobs** explains 40 repairs step by step, with torques and the parts you need.
 - **Order** keeps your list of part numbers, to copy or print.
@@ -58,11 +60,43 @@ Would you like to see something new, or is something not right? **[Request a fea
 
 The model starts as a European 3.0 from 2019 with left-hand drive (model code DB41L-ZRLW). Under **My car** you can change it to yours. Parts for other versions and countries are marked.
 
-## How accurate is it?
+## Disclaimer
 
-The main dimensions and the layout follow published data and photos of real cars. Many parts are simplified, so use the model to explore and learn, not as a repair manual. Before you work on a car, check part numbers with a dealer, and torques and steps in the official repair manual.
+**Not a repair manual.** The jobs in the workshop are short summaries to help you understand the work. They are based on Toyota's repair manual for the 2020 Supra, US edition, so your car can differ. Steps, warnings and special tools can be missing. Always follow the official manual for your own car, and leave the work to a qualified mechanic if you are not sure.
 
-American prices are list prices without tax. European prices include 21% VAT, and those that say "about" are worked out from the American price.
+**Some work is dangerous.** Airbags and belt tensioners, the fuel system, brakes, steering, the air conditioning, the 12 V battery and a lifted car can cause serious injury. Do not work on these with only this website as your guide.
+
+**The model is not exact.** The main dimensions and the layout follow published data and photos of real cars. Many parts are simplified, and the places and sizes of small parts, wires, pipes and hoses are estimates. Do not use the model to measure, drill, cut or make parts.
+
+**Part numbers can be wrong or out of date.** Toyota replaces numbers, and parts differ by country, year and equipment. Let a dealer check every number with your chassis number before you order.
+
+**Prices are only a guide.** American prices are list prices without tax. European prices include 21% VAT, and those that say "about" are worked out from the American price. Nothing here is an offer to sell.
+
+**No warranty.** Everything is provided "as is" and you use it at your own risk. As far as the law allows, the makers are not liable for damage, injury, cost or loss that comes from using it.
+
+**Not official.** This project is not made, checked, sponsored or approved by Toyota, BMW, ZF or any other company. Names and logos belong to their owners.
+
+## Build it into iDrive 6?
+
+The A90 has a BMW iDrive 6 screen, and more and more people are making their own apps for it. **It would be really cool to see a slimmed-down version of this 3D Supra running in the car itself.** If you build apps for iDrive 6, you are very welcome to try.
+
+Some ideas for a small version:
+
+- the engine or the gearbox turning on the screen, driven by the real rpm and gear;
+- a "where is it?" guide for fuses, earth points, sensors and filters;
+- the fluids and tightening torques as a simple list;
+- a walk around the exploded car, made of pictures that are drawn beforehand.
+
+Good places to start are [NBTFoundry](https://nbtfoundry.github.io/), [ID6 apps](https://github.com/inotbarnacle/ID6_apps_prerelease), [a90_supra_id6](https://github.com/Hyuria/a90_supra_id6) and the [Supra forum](https://www.supramkv.com/threads/id6-custom-apps.40658/). These are separate projects that we have not tested.
+
+**Good to know before you start**
+
+- The apps we looked at are native programs, not websites. This page is made for a modern browser, so it needs a new, much lighter version.
+- The screen of the head unit is wide and low, and differs per car. One of these projects supports 800 × 480 up to 1920 × 720 pixels.
+- You may adapt the parts that we made ourselves for a free, non-commercial iDrive 6 app. The **car body, interior, rims and calipers must stay out**, because that 3D model belongs to its maker. The exact conditions are in [LICENSE.md](LICENSE.md#3-your-own-idrive-6-project).
+- Changing the software of a head unit can break it and can affect your warranty. That is at your own risk. Never use such an app while you are driving.
+
+Are you working on this, or do you need the readable source code of a part? [Let us know](https://github.com/Silvertec-belgium/supra-a90-take-apart/issues). We would love to see it.
 
 ## Privacy
 
@@ -72,10 +106,10 @@ There are no accounts, cookies or trackers in the page. Your settings and your o
 
 Click **Code**, then **Download ZIP**. Extract the zip and double-click `index.html`.
 
-## Credits and rights
+## Terms of use and credits
 
-This is a personal, **non-commercial** fan project. It is not made, checked or approved by Toyota, BMW or ZF. Names and logos belong to their owners.
+**You may use this project for non-commercial purposes only.** You may open it, share the link, use it for your hobby or study, and share pictures of it for free. You may not sell it, use it in or for a business, or upload a copy somewhere else. This is not an open-source project. The full terms are in [LICENSE.md](LICENSE.md).
 
-- **Car body, interior, rims and brake calipers**: based on the 3D model "Toyota Supra 2020 HQ Interior" from CGTrader. It belongs to its original maker and is used here under license. Please do not extract, copy, share or sell it, or use it in another project.
+- **Car body, interior, rims and brake calipers**: based on the 3D model "Toyota Supra 2020 HQ Interior" from CGTrader. It belongs to its original maker and is used here under license. Do not extract, copy, share or sell it, or use it in another project.
 - **3D engine**: [three.js](https://threejs.org), MIT license, © three.js authors.
-- **Everything else**: all rights reserved. This repository has no open-source license, so please ask before you reuse something.
+- **Everything else**: © 2026 Silvertec-belgium.

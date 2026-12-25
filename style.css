@@ -156,3 +156,4 @@ dialog h2{font-size:19px;margin-top:0}dialog dl{display:grid;grid-template-colum
 .myline{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:12px;min-height:52px;font-size:15px}.myline .seg{min-width:148px}.myline select{min-width:148px;min-height:44px}.myline .yn{min-width:120px}
 dialog p+h2{margin-top:22px}dialog a{color:inherit}
 .ask{margin:14px 0 0;font-size:14px}.ask a{display:inline-block;padding:10px 0;color:var(--ink);font-weight:600}
+#sview{margin:0 0 18px}
