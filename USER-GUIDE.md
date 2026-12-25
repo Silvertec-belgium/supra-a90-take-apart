@@ -141,7 +141,10 @@ Choose a factory color, or mix your own color in a solid, metallic or matte fini
 
 ![The choice of interiors, seen from inside](docs/guide-paint.jpg)
 
-Under **Interior** you choose the seats and trim. **Look inside** takes you to the driver's seat.
+Under **Interior** you choose the seats and trim. Two buttons above the list move you in and out of the car, and the light one shows where you are now:
+
+- **Look from inside** takes you to the driver's seat.
+- **Look from outside** brings you back to the spot where you were before.
 
 | Interior | Which cars had it |
 |---|---|

@@ -2,6 +2,15 @@
 
 What is new in each version of the [3D Supra](https://silvertec-belgium.github.io/supra-a90-take-apart/). The newest version is at the top.
 
+## 1.8.2 (25 December 2026)
+
+**Changed**
+- Paint, Interior: **Look inside** is now two buttons, **Look from outside** and **Look from inside**. They show where you are, and going out brings you back to the spot where you were before. They are above the list, so you can find them on a phone.
+
+**Corrected in the 3D car**
+- Black interior parts looked dark blue in daylight, because they reflected the blue sky. They are black now.
+- Two small bright spots on the console and the instrument display are gone.
+
 ## 1.8.1 (25 December 2026)
 
 **Added**
