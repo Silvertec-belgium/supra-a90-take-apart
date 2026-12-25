@@ -47,10 +47,26 @@ It works in recent versions of Firefox, Chrome, Edge and Safari, on a computer, 
 
 - **Strip** takes the car, or one section of it, apart layer by layer. Switch to **Exploded** or **Laid out** to see all its parts at once, and tap a part for its name and number.
 - **Find** shows where things are: earth points, fuses, control units, sensors, pipes and wiring.
-- **Jobs** explains 40 repairs step by step, with torques and the parts you need.
+- **Jobs** explains 40 repairs step by step, with torques and the parts you need. A tag shows [where each job comes from](#where-the-repair-jobs-come-from).
 - **Order** keeps your list of part numbers, to copy or print.
 
 Parts in **orange** can be used only once: always fit a new one.
+
+## Where the repair jobs come from
+
+Every job has a tag, and every step has a small mark. With the buttons above the list you see the jobs from one source only.
+
+| Tag | What it means |
+|---|---|
+| **Toyota manual** | From Toyota's repair manual for the 2020 Supra, US edition. The step names the page. The text is shortened and rewritten with AI, and Toyota did not check it. |
+| **AI-written** | Not in that manual. Written by AI from general workshop knowledge, so check it before you rely on it. A single sentence like this in a step from the manual is shown apart, as an "AI note". |
+| **Owner tip** | A tip from another Supra owner. It is read before it is added, but nobody tested it on your car. |
+
+At this moment, 38 of the 40 jobs are based on the manual. The front fender and the welded side panel are not in it.
+
+## Share a tip
+
+Did you do a job on your own Supra? Open that job in the app, choose the step and press **Share your own tip**, or [open the form here](https://github.com/Silvertec-belgium/supra-a90-take-apart/issues/new?template=share-a-tip.yml). You can add photos. Every tip is read first, so it does not appear in the app straight away. You need a free GitHub account, and what you post is public.
 
 ## Request a feature
 
@@ -62,7 +78,7 @@ The model starts as a European 3.0 from 2019 with left-hand drive (model code DB
 
 ## Disclaimer
 
-**Not a repair manual.** The jobs in the workshop are short summaries to help you understand the work. They are based on Toyota's repair manual for the 2020 Supra, US edition, so your car can differ. Steps, warnings and special tools can be missing. Always follow the official manual for your own car, and leave the work to a qualified mechanic if you are not sure.
+**Not a repair manual.** The jobs in the workshop are short summaries to help you understand the work. Most of them are based on Toyota's repair manual for the 2020 Supra, US edition, so your car can differ. Some steps and notes are written by AI, and the app marks them. Steps, warnings and special tools can be missing. Always follow the official manual for your own car, and leave the work to a qualified mechanic if you are not sure.
 
 **Some work is dangerous.** Airbags and belt tensioners, the fuel system, brakes, steering, the air conditioning, the 12 V battery and a lifted car can cause serious injury. Do not work on these with only this website as your guide.
 

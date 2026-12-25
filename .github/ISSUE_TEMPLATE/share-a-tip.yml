@@ -1,0 +1,70 @@
+name: Share a tip
+description: Did you do a job on your own Supra? Share a tip that helps other owners. You can add photos.
+title: "[Tip] "
+labels: ["owner tip"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for sharing what you learned!
+        Every tip is read first. If it is added, it appears in the app at the step it is about, with the tag "Owner tip".
+        Everything you post here is public, so leave out private things such as your address, license plate or chassis number.
+  - type: input
+    id: job
+    attributes:
+      label: Which job is it about?
+      description: The app fills this in when you press "Share your own tip".
+      placeholder: "For example: Front brake pads and discs"
+    validations:
+      required: true
+  - type: input
+    id: step
+    attributes:
+      label: Which step?
+      description: Leave this empty if the tip is about the whole job.
+      placeholder: "For example: 5. Take off the caliper"
+  - type: textarea
+    id: tip
+    attributes:
+      label: Your tip
+      description: In your own words. What did you do, and what does it help with? Do not copy text from a manual.
+    validations:
+      required: true
+  - type: input
+    id: car
+    attributes:
+      label: Your car
+      description: Country, year, engine and gearbox. That shows for which cars the tip is right.
+      placeholder: "For example: Belgium, 2019, 3.0 automatic"
+    validations:
+      required: true
+  - type: dropdown
+    id: done
+    attributes:
+      label: Did you do this yourself?
+      options:
+        - Yes, on my own car
+        - Yes, on another Supra
+        - No, I read or heard it somewhere
+    validations:
+      required: true
+  - type: upload
+    id: photos
+    attributes:
+      label: Photos
+      description: Drag your photos here, or click to choose them. Only use photos that you took yourself or may share.
+    validations:
+      required: false
+      accept: ".png,.jpg,.jpeg,.gif,.webp,.mp4,.mov"
+  - type: input
+    id: name
+    attributes:
+      label: Name to show with the tip
+      description: Leave this empty if you do not want a name with it.
+  - type: checkboxes
+    id: ok
+    attributes:
+      label: Permission
+      options:
+        - label: The tip may be shortened or translated, and shown in the app and in this repository.
+          required: true

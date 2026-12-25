@@ -2,6 +2,24 @@
 
 What is new in each version of the [3D Supra](https://silvertec-belgium.github.io/supra-a90-take-apart/). The newest version is at the top.
 
+## 1.5 (25 December 2026)
+
+**Added**
+- Workshop, Jobs: a tag shows where each job comes from: **Toyota manual**, **AI-written** or **Owner tip**. Every step has its own mark and names the page of the manual.
+- Buttons above the list of jobs, to see the jobs from one source only.
+- Sentences that are not in the manual are now shown apart, as an "AI note".
+- **Share your own tip**: a form for tips from other owners. They are read before they appear in the app.
+
+**Corrected**, after comparing all 213 steps with the manual
+- Coolant: when to close the caps, and how to start the bleeding of each circuit.
+- The electric pump low on the left side of the engine moves the coolant of the charge air, not of the heater.
+- The plate under the front axle: its bolts are for single use, at 56 Nm + 45°, and you may not drive without it. It was missing in seven jobs.
+- Fuel injectors: the limit of 13 Nm is for the puller, and the bolts of the rail are tightened twice.
+- Door mirror: the glass comes off at 18 to 23 °C, without extra heat.
+- Rear bumper: the lower screws at the sides are 2.6 Nm, not 3 Nm.
+- Windshield camera: reset it after new glass. It then learns again by itself.
+- Smaller changes in the steps for the engine oil, the brakes, the propeller shaft, the window motor and the oil pan.
+
 ## 1.4 (25 December 2026)
 
 **Added**
