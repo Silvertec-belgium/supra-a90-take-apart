@@ -10,7 +10,8 @@
 </head><body>
 <header id="bar">
  <h1>GR Supra A90 <small>3.0 straight-six, 8-speed automatic</small></h1>
- <button id="tour" class="solid" type="button"><span class="ic" data-i="play"></span><span><span class="wide">Take the tour</span><span class="slim">Tour</span></span></button>
+ <button id="minebtn" type="button" aria-controls="t-mine"><span class="ic" data-i="car"></span><span><span class="wide">My car</span><span class="slim">My car</span></span></button>
+ <button id="tour" class="solid" type="button" aria-label="Take the tour"><span class="ic" data-i="play"></span><span><span class="wide">Take the tour</span><span class="slim">Tour</span></span></button>
  <button id="theme" class="icon" type="button"></button>
  <button id="helpbtn" class="icon" type="button" aria-label="Help and about" title="Help and about" data-i="help"></button>
 </header>
@@ -28,6 +29,7 @@
  <div id="tabs" role="tablist" aria-label="Controls"></div>
  <aside id="panel">
   <button id="grab" type="button" aria-label="Hide this panel"></button>
+  <section id="t-mine" aria-label="My car" hidden><div id="minebox"></div></section>
   <section id="t-look" role="tabpanel" aria-labelledby="b-look">
    <fieldset id="circuits" hidden><legend>Circuits</legend><div id="cirs"></div><div class="row"><button id="cirall" type="button">Show all</button><button id="cirnone" type="button">Hide all</button></div><p id="cirtext" class="info"></p></fieldset>
    <fieldset><legend>Show it as</legend><div id="mode" class="seg" role="group" aria-label="How to show it"></div>
@@ -37,6 +39,7 @@
    <fieldset><legend>Camera</legend><div id="cam" class="chips car"></div><div id="ev" class="chips"></div></fieldset>
    <fieldset><legend>Surroundings</legend><div id="time" class="chips"></div></fieldset>
    <button id="back" type="button" class="wideb">Put everything back</button>
+   <p class="info ask">Missing something? <a href="https://github.com/Silvertec-belgium/supra-a90-take-apart/issues/new?template=request-a-feature.yml" target="_blank" rel="noopener">Request a feature</a></p>
   </section>
   <section id="t-ctrl" role="tabpanel" aria-labelledby="b-ctrl"><div id="dock"></div><p id="ctrlnote" class="info">These work on the whole car. <button type="button" class="link">Show the whole car</button></p></section>
   <section id="t-drive" role="tabpanel" aria-labelledby="b-drive">
@@ -65,7 +68,7 @@
    <div id="catalog" hidden>
     <div id="cathome"><label class="line first" for="lookup">Look up a part <output id="hitn"></output></label><input id="lookup" type="search" placeholder="Name or number, for example piston" autocomplete="off" spellcheck="false">
      <button id="onlymine" class="switch" type="button" aria-pressed="true">Only parts for my car</button>
-     <details id="mycar"><summary>My car: DB41L-ZRLW <span id="carsum"></span></summary><p class="info">3.0 with left-hand drive and the two-port exhaust manifold, sold in Belgium, August 2019. Fill in what you know, and the numbers that depend on it are sorted out for you.</p><div id="carform"></div></details>
+     <button id="mycar" type="button" class="hit"><span>My car<small id="carsum"></small></span><b>Change</b></button>
      <p id="nohit" class="info" hidden>Nothing found. Try a shorter word, or only the first five characters of the number.</p><div id="hits" hidden></div><div id="cats"></div><p id="catinfo" class="info"></p></div>
     <div id="catdia" hidden><div class="dnav"><button id="dback" type="button"><span class="ic" data-i="prev"></span>All groups</button><button id="dprev" class="icon" type="button" aria-label="Previous drawing" title="Previous drawing" data-i="prev"></button><button id="dnext" class="icon" type="button" aria-label="Next drawing" title="Next drawing" data-i="next"></button></div>
      <p id="dcrumb" class="info"></p><h2 id="dname"></h2><p id="dnote" class="info"></p><div id="dexpwrap"><label class="line" for="dexp">Take apart</label><input id="dexp" type="range" min="0" max="100" value="100"><button id="oncebtn" class="switch" type="button" aria-pressed="true">Color single-use parts orange</button></div><p id="dhid" class="info" hidden><span></span><button type="button" class="link">Show them</button></p><div id="ditems"></div><div id="dlinks"></div></div></div>
@@ -90,8 +93,10 @@
 <dialog id="help" aria-labelledby="helph"><button class="icon x" type="button" aria-label="Close" data-i="x"></button>
  <h2 id="helph">How to move around</h2>
  <dl><dt>Turn</dt><dd>Drag with one finger or the left mouse button</dd><dt>Move</dt><dd>Drag with two fingers or the right mouse button</dd><dt>Zoom</dt><dd>Pinch or scroll. It zooms to the spot you point at</dd><dt>Name a part</dt><dd>Tap or click it</dd><dt>Center on it</dt><dd>Double-tap or double-click it</dd><dt class="keys">Fly</dt><dd class="keys">W A S D, with E for up and Q for down</dd></dl>
- <h2>In the workshop</h2><dl><dt>Strip</dt><dd>Take the whole car or one section apart, layer by layer</dd><dt>Find</dt><dd>Earth points, fuses, control units, wiring, pipes, materials and more</dd><dt>Jobs</dt><dd>Repairs step by step, with the parts to replace</dd><dt>Order</dt><dd>Your list of part numbers, to copy or print</dd></dl><p>Orange means single use: always fit a new one. The page is set up for a left-hand drive car for Europe, type DB41L-ZRLW. Parts for other cars are in the catalog too and say so. The steps are general workshop practice, and tightening torques are only given where we have a source. The Toyota repair manual goes first. Places and sizes of small parts, wires and pipes are estimates.</p>
- <h2>About this model</h2><p>Gear teeth, ratios, bore and stroke are published figures. Valve sizes, wall thicknesses, and the exact position of joints and accessories are estimates. Body, interior, wheel rims and brake calipers: licensed 3D model “Toyota Supra 2020 HQ Interior” from CGTrader, adjusted to Toyota’s published dimensions. Engine, gearbox, running gear and body frame: modeled from scratch, close to the real car but not factory data. Unofficial, not connected to Toyota. Part numbers and prices come from a parts catalog for the 3.0 with the 8-speed automatic. The diagrams are our own, made from this 3D model.</p></dialog>
+ <h2>In the workshop</h2><dl><dt>Strip</dt><dd>Take the whole car or one section apart, layer by layer</dd><dt>Find</dt><dd>Earth points, fuses, control units, wiring, pipes, materials and more</dd><dt>Jobs</dt><dd>Repairs step by step, with the parts to replace</dd><dt>Order</dt><dd>Your list of part numbers, to copy or print</dd></dl><p>Orange means single use: always fit a new one. The page starts with a left-hand drive car for Europe, type DB41L-ZRLW. Parts for other cars are in the catalog too and say so. Set your own car under My car. The order of the steps and the tightening torques come from Toyota’s repair manual for the 2020 Supra, US edition. If they ever differ, follow Toyota’s own manual. Places and sizes of small parts, wires and pipes are estimates.</p>
+ <h2>Request a feature</h2><p>Would you like to see something new, or is something not right? <a href="https://github.com/Silvertec-belgium/supra-a90-take-apart/issues/new?template=request-a-feature.yml" target="_blank" rel="noopener">Fill in the request form</a>. You can add photos. You need a free GitHub account, and what you post is public.</p>
+ <h2>About this model</h2><p>Gear teeth, ratios, bore and stroke are published figures. Valve sizes, wall thicknesses, and the exact position of joints and accessories are estimates. Body, interior, wheel rims and brake calipers: licensed 3D model “Toyota Supra 2020 HQ Interior” from CGTrader, adjusted to Toyota’s published dimensions. Engine, gearbox, running gear and body frame: modeled from scratch, close to the real car but not factory data. Unofficial, not connected to Toyota. Part numbers come from a parts catalog for the 3.0 with the 8-speed automatic. The diagrams are our own, made from this 3D model.</p>
+ <h2>Where the prices come from</h2><p>American list prices: <a href="https://www.toyotapartsdeal.com/toyota-gr_supra-parts.html" target="_blank" rel="noopener">Toyota Parts Deal</a>. For a few parts we found a price at a European shop, <a href="https://buyallparts.com/" target="_blank" rel="noopener">BuyAllParts</a> or <a href="https://www.fensport.co.uk/collections/toyota-gr-supra-a90-3-0-turbo-03-19" target="_blank" rel="noopener">Fensport</a>. Toyota does not publish its European parts prices, so the others are worked out from the American price and say “about”.</p></dialog>
 <script src="supra-data.js"></script>
 <script src="supra.js"></script>
 </body></html>
