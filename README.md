@@ -1,53 +1,61 @@
 # Supra A90 take-apart
 
-An interactive 3D model of the Toyota GR Supra A90 3.0 that runs in your browser. Look at the car from every side, open it, drive it, take it apart piece by piece, and look up its parts.
+Take a Toyota GR Supra apart in your browser. This is an interactive 3D model of the 3.0 six-cylinder with the 8-speed automatic, from the paint down to the pistons, the gears and the wiring.
 
-![The car](docs/car.jpg)
+### [▶ Open the 3D Supra](https://silvertec-belgium.github.io/supra-a90-take-apart/)
 
-| Engine | Electrical | Exploded |
+It is free, and there is nothing to install.
+
+[![Red GR Supra in the 3D viewer](docs/car.jpg)](https://silvertec-belgium.github.io/supra-a90-take-apart/)
+
+| Engine | Electrical system | Exploded view |
 |---|---|---|
-| ![Engine](docs/engine.jpg) | ![Electrical system](docs/electrical.jpg) | ![Exploded view](docs/exploded.jpg) |
+| ![The engine on its own](docs/engine.jpg) | ![The wiring of the whole car in colors](docs/electrical.jpg) | ![The car in separate pieces](docs/exploded.jpg) |
 
 ## What you can do
 
-- **View**: see the whole car, the engine, the gearbox, the running gear or the electrical system. Make it see-through, explode it, or lay every part out on the floor.
-- **Controls**: open the doors, windows, hood and hatch, and use the lights, including the turn signals, the reverse light and the rear fog light. Put the car on a lift.
-- **Drive**: start the engine, change gear, steer, and watch the pistons, valves and gears move in slow motion.
-- **Paint**: choose a factory color or mix your own, in daylight, at dusk or at night.
-- **Parts**: search the catalog by name or part number. Parts that you may use only once are clearly marked.
-- **Workshop**: strip the car layer by layer, find earth points, fuses, sensors and wiring, follow jobs step by step, and keep an order list.
+- **Look around**: view the whole car, or only the engine, gearbox, running gear or electrical system. Make it see-through, explode it, or lay every part out on the floor.
+- **Use it**: open the doors, windows, hood and hatch, switch the lights, and put the car on a lift.
+- **See it run**: start the engine, change gear and steer, and watch the pistons, valves and gears move in slow motion.
+- **Paint it**: pick a factory color or mix your own, and see it in daylight, at dusk or at night.
+- **Find parts**: search the catalog by name or part number. Parts that can be used only once are marked.
+- **Visit the workshop**: strip the car layer by layer, find earth points, fuses and sensors, and follow repair jobs step by step.
 
-## Which car is it?
+New here? Start with **Take the tour** at the top of the page.
 
-The reference car is a **DB41L-ZRLW**: 3.0 six-cylinder (B58, two-port exhaust manifold), 8-speed automatic, left-hand drive, sold in Belgium in August 2019. Parts for other versions are marked as such.
+## Controls
 
-## How to open it
+| | Mouse | Touch |
+|---|---|---|
+| Turn | Drag | One finger |
+| Zoom | Scroll wheel | Pinch |
+| Move | Right-click and drag | Two fingers |
+| Select a part | Click | Tap |
 
-**On your own computer.** Click *Code*, *Download ZIP*, extract the zip, and double-click `index.html`. Extract it first: the page does not work from inside the zip.
+It works in recent versions of Firefox, Chrome, Edge and Safari, on a computer, tablet or phone. The first load takes a moment, because the whole car is about 10 MB.
 
-**Online.** Turn on GitHub Pages for this repository: *Settings*, *Pages*, *Deploy from a branch*, branch `main`, folder `/ (root)`. After a few minutes the page is on `https://<your account>.github.io/<this repository>/`.
+## Which Supra is it?
 
-You need a recent version of Firefox, Chrome, Edge or Safari with 3D graphics (WebGL 2) turned on. The page sends nothing anywhere: your settings and your order list stay in your own browser.
+The model follows a European 3.0 from 2019 with left-hand drive (model code DB41L-ZRLW). Parts for other versions and countries are marked.
 
-## What is in the files
+## How accurate is it?
 
-| File | What it is |
-|---|---|
-| `index.html`, `style.css` | The page and its looks |
-| `supra.js` | The program, with [three.js](https://threejs.org) inside. The engine, gearbox, chassis, wiring and small parts are built here in code |
-| `supra-data.js` | The body shape, textures and shadows, packed for this page |
-| `docs/` | The pictures in this file |
+The main dimensions and the layout follow published data and photos of real cars. Many parts are simplified, so use the model to explore and learn, not as a repair manual. Before you work on a car, check part numbers with a dealer, and torques and steps in the official repair manual. Prices are indications.
 
-There is nothing to install or build. Keep the files together in one folder.
+## Privacy
 
-## Accuracy
+There are no accounts, cookies or trackers in the page. Your settings and your order list stay in your own browser. The page loads its font from Google Fonts.
 
-This is a model to explore and learn from, not a repair manual. The main dimensions and the layout follow published data and photos of real cars, but many parts are simplified. Always check part numbers with your dealer, and torques and work steps in the official repair manual, before you work on a car. Prices are indications.
+## Run it offline
 
-## Rights
+Click **Code**, then **Download ZIP**. Extract the zip and double-click `index.html`.
 
-This is a personal, **non-commercial** project. It is not made, checked or approved by Toyota, BMW or ZF. Names and logos belong to their owners.
+## Credits and rights
 
-- **Car body, interior, rims and brake calipers**: based on the 3D model "Toyota Supra 2020 HQ Interior" from CGTrader. It belongs to its original maker and was licensed for this project only. You may not extract, copy, share or sell it, or use it in another project.
-- **three.js**: MIT license, © three.js authors.
-- **Everything else**: all rights reserved. There is no open-source license on this repository, so please ask before you reuse something.
+This is a personal, **non-commercial** fan project. It is not made, checked or approved by Toyota, BMW or ZF. Names and logos belong to their owners.
+
+- **Car body, interior, rims and brake calipers**: based on the 3D model "Toyota Supra 2020 HQ Interior" from CGTrader. It belongs to its original maker and is used here under license. Please do not extract, copy, share or sell it, or use it in another project.
+- **3D engine**: [three.js](https://threejs.org), MIT license, © three.js authors.
+- **Everything else**: all rights reserved. This repository has no open-source license, so please ask before you reuse something.
+
+Found a mistake, or do you know the car better? [Open an issue](https://github.com/Silvertec-belgium/supra-a90-take-apart/issues).
