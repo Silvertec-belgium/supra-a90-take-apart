@@ -176,7 +176,7 @@ The names and years come from Toyota's own [price list for Belgium of June 2019]
 |---|---|
 | ![Searching for water pump gives 15 parts](docs/parts-search.jpg) | ![The turbocharger in blue, with its number and estimated price](docs/parts-price.jpg) |
 
-**Orange** means that a part can be used only once. Prices are only a guide, see the [disclaimer](README.md#disclaimer).
+**Orange** means that a part can be used only once. The switch **Color single-use parts orange** turns the color on or off, in the drawing, in the names and in the list. Prices are only a guide, see the [disclaimer](README.md#disclaimer).
 
 ## 9. Electrical: follow the wiring
 

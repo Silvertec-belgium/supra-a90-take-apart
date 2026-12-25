@@ -2,6 +2,20 @@
 
 What is new in each version of the [3D Supra](https://silvertec-belgium.github.io/supra-a90-take-apart/). The newest version is at the top.
 
+## 1.8.4 (25 December 2026)
+
+**Corrected in the 3D car**
+- The wheel arches have the height from Toyota's repair manual: 368 mm above the wheel center at the front and 366 mm at the rear, for 19-inch wheels and adaptive dampers. They were 10 mm and 24 mm too high, so the gap above the tires was too large.
+- The edges of the wheel arches are round. They were made of short straight pieces.
+- The black liners now cover the body color inside the wheel arches.
+- The charge air cooler stays inside the plastic intake manifold.
+- The engine cover no longer has a coolant pump, a corner of the air box or a fuel line coming through it.
+- The small coolant tank, the air box and the wiring no longer run through the strut towers.
+- The oil pump stays inside the oil pan cover, and the exhaust camshaft stays under its cover.
+
+**Solved**
+- Part numbers: with **Color single-use parts orange** switched off, the numbers and the "Use once" marks stayed orange. Now they lose the color too.
+
 ## 1.8.3 (25 December 2026)
 
 **Corrected in the 3D car**
