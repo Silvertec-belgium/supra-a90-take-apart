@@ -42,6 +42,18 @@ Every step takes the right parts off, and shows the torques, the part numbers an
 |---|---|
 | ![Step 4 of the brake job: take out the pads](docs/job-brakes.jpg) | ![Step 3 of the spark plug job: unscrew the spark plugs](docs/job-spark-plugs.jpg) |
 
+**Look up a part and what it costs**
+
+Search by name or number, or open a drawing. The drawings are made from the 3D model, so you can turn them. Parts in orange can be used only once. Prices are [only a guide](#disclaimer): "about" means an estimate.
+
+| Search by name or number | A drawing with the part numbers and prices |
+|---|---|
+| ![Searching for water pump gives 15 parts, each with a number and a price](docs/parts-search.jpg) | ![The turbocharger and its small parts, each with a number, a name and a price](docs/parts-drawing.jpg) |
+| **One part, with its estimated price** | **Order list with the total** |
+| ![The turbocharger in blue, with an estimated price in Europe and the American list price](docs/parts-price.jpg) | ![An order list for the front brakes with quantities and the estimated total](docs/parts-order.jpg) |
+| **Where is it? For example the sensors** | **All parts of the car** |
+| ![The car as a faint outline, with every sensor in the color of its group](docs/parts-sensors.jpg) | ![The whole car taken apart, with part names](docs/guide-parts.jpg) |
+
 **Inside, engine and wiring**
 
 | Black interior | Seats |

@@ -156,6 +156,10 @@ The names and years come from Toyota's own [price list for Belgium of June 2019]
 3. Tap a number or a line in the list to see the part number, the price and whether it fits your car.
 4. **Add** puts it on your order list.
 
+| Search | One part, with its price |
+|---|---|
+| ![Searching for water pump gives 15 parts](docs/parts-search.jpg) | ![The turbocharger in blue, with its number and estimated price](docs/parts-price.jpg) |
+
 **Orange** means that a part can be used only once. Prices are only a guide, see the [disclaimer](README.md#disclaimer).
 
 ## 9. Electrical: follow the wiring
@@ -184,6 +188,8 @@ Choose **Electrical** above the picture. Every circuit has its own color. Tap a 
 A tag shows whether a job comes from Toyota's repair manual, is written by AI, or has a tip from another owner. [What the tags mean](README.md#where-the-repair-jobs-come-from). Did you do the job yourself? Press **Share your own tip** in that step.
 
 **Order** is your list of part numbers. You can copy it or print it, and take it to your dealer. It stays in your own browser.
+
+![An order list for the front brakes with the estimated total](docs/parts-order.jpg)
 
 ## 11. Phone and tablet
 
