@@ -26,13 +26,27 @@ All pictures are made in the app itself. You choose the place, the light and the
 | **Mountain road, daylight** | **Car park, dusk** |
 | ![Red Supra near snowy mountains](docs/mountain-day.jpg) | ![Red Supra on the car park at dusk](docs/carpark-dusk.jpg) |
 
-**Inside and underneath the skin**
+**Taken apart**
+
+| Whole car in the garage | Whole car |
+|---|---|
+| ![The car in separate pieces in the garage](docs/garage-exploded.jpg) | ![The car in separate pieces](docs/exploded.jpg) |
+| **Engine** | **Transmission** |
+| ![The six-cylinder engine in separate pieces](docs/engine-exploded.jpg) | ![The 8-speed automatic in separate pieces, with the propeller shaft and the differential](docs/gearbox-exploded.jpg) |
+
+**A repair job, step by step**
+
+Every step takes the right parts off, and shows the torques, the part numbers and what to replace. A tag tells [where the step comes from](#where-the-repair-jobs-come-from).
+
+| Front brake pads and discs | Spark plugs and ignition coils |
+|---|---|
+| ![Step 4 of the brake job: take out the pads](docs/job-brakes.jpg) | ![Step 3 of the spark plug job: unscrew the spark plugs](docs/job-spark-plugs.jpg) |
+
+**Inside, engine and wiring**
 
 | Black interior | Seats |
 |---|---|
 | ![The dashboard and the black interior](docs/inside.jpg) | ![The black sport seats](docs/seats.jpg) |
-| **Exploded in the garage** | **Exploded** |
-| ![The car in separate pieces in the garage](docs/garage-exploded.jpg) | ![The car in separate pieces](docs/exploded.jpg) |
 | **Engine** | **Electrical system** |
 | ![The engine on its own](docs/engine.jpg) | ![The wiring of the whole car in colors](docs/electrical.jpg) |
 

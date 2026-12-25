@@ -76,6 +76,12 @@ The page starts with a European 3.0 from 2019 with left-hand drive, model code D
 
 ![All parts laid out on the floor](docs/guide-layout.jpg)
 
+This also works for one section. Choose **Engine**, **Gearbox** or **Running gear** above the picture, and then **Exploded**.
+
+| Engine | Transmission |
+|---|---|
+| ![The engine in separate pieces](docs/engine-exploded.jpg) | ![The transmission in separate pieces](docs/gearbox-exploded.jpg) |
+
 **Show part names** puts names next to the parts. **Add part numbers** adds the numbers. **Put everything back** makes the car whole again.
 
 **Camera** jumps to a fixed view, such as Inside, Engine bay or Underneath. Underneath also lifts the car.
@@ -168,7 +174,7 @@ Choose **Electrical** above the picture. Every circuit has its own color. Tap a 
 
 **Jobs** explains 40 repairs step by step.
 
-![A step of the oil change with the part and the torque](docs/guide-job.jpg)
+![A step of the brake job: the pads come out, with their part numbers](docs/job-brakes.jpg)
 
 1. Choose a job. With the buttons above the list you see only the jobs from one source.
 2. Go through the steps with the arrows above the picture. The parts of that step come off.
