@@ -2,6 +2,20 @@
 
 What is new in each version of the [3D Supra](https://silvertec-belgium.github.io/supra-a90-take-apart/). The newest version is at the top.
 
+## 2.1 (26 December 2026)
+
+**New**
+- **Cutaway** now cuts the engine and the gearbox open from the start. The housings are sliced, and the crankshaft, pistons, valves and gears stay whole. You can also choose **Whole**, or **In half** to slice everything.
+- **Let the engine run** in the cutaway: watch the pistons and the crankshaft move.
+- My car: **Name at the back** shows or removes the small word "Toyota" above "Supra".
+- A see-through loading screen shows how far the page is when you open a view or a place that is not ready yet.
+- A [roadmap](ROADMAP.md) shows what is planned, such as the 32 other Supra models. Each item has its own page where you can vote and comment.
+
+**Changed**
+- **Rolling chassis** no longer shows the bulkhead, the front side members and strut towers, the radiator support, the lower back panel, the cross brace, the engine cover and the brake booster. A show stand of black tubes and clear plates holds what was bolted to them, such as the front struts, the radiators, the steering wheel, the pedals and the coolant tanks.
+- **Electrical**: the lamps are see-through, like the mirrors, so only the lights inside them stand out. The center rear lamp now has its housing, also on the whole car.
+- The cutaway needs less preparation, and the page prepares it before the other views.
+
 ## 2.0 (26 December 2026)
 
 **New**

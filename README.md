@@ -36,13 +36,13 @@ All pictures are made in the app itself. You choose the place, the light and the
 
 **Cutaway and rolling chassis**
 
-**Cutaway** slices the car open along a line you choose. **Rolling chassis** leaves out the body panels and the interior, and keeps everything the car stands and drives on.
+**Cutaway** slices the car open along a line you choose. The engine and the gearbox are cut open too, and you can let the engine run. **Rolling chassis** leaves out the body panels and the interior, and shows what the car stands and drives on, held by a show stand of black tubes and clear plates.
 
-| Cutaway, lengthwise | Cutaway, with the engine and gearbox cut open too |
+| Cutaway, lengthwise | The engine and the gearbox, cut open |
 |---|---|
-| ![White Supra sliced lengthwise, with red cut edges](docs/cutaway.jpg) | ![The engine and the gearbox cut open in the car](docs/cutaway-engine.jpg) |
+| ![White Supra sliced lengthwise, with red cut edges](docs/cutaway.jpg) | ![The housings of the engine and the gearbox cut open, with the crankshaft, pistons and gears whole](docs/cutaway-engine.jpg) |
 | **Cutaway, from above** | **Rolling chassis** |
-| ![Blue Supra without its upper half, seen from above](docs/cutaway-top.jpg) | ![The bare lower body with the engine, gearbox, suspension, steering, brakes and wheels](docs/rolling-chassis.jpg) |
+| ![Blue Supra without its upper half, seen from above](docs/cutaway-top.jpg) | ![The floor of the car on a show stand, with the engine, gearbox, suspension, steering, brakes and wheels](docs/rolling-chassis.jpg) |
 | **Rolling chassis in separate pieces** | **How to choose where to cut** |
 | ![All parts of the rolling chassis apart](docs/rolling-chassis-exploded.jpg) | ![The cutaway on the screen, with the buttons and the slider](docs/guide-cut.jpg) |
 
@@ -99,8 +99,8 @@ It works in recent versions of Firefox, Chrome, Edge and Safari, on a computer, 
 | Button | What you see |
 |---|---|
 | **Whole car** | The complete car |
-| **Cutaway** | The car sliced open lengthwise, crosswise or from above. A slider decides where. |
-| **Rolling chassis** | The bare lower body with the engine, gearbox, suspension, steering, brakes and wheels |
+| **Cutaway** | The car sliced open lengthwise, crosswise or from above. A slider decides where. The engine and gearbox can be whole, cut open or in half. |
+| **Rolling chassis** | The bare floor with the engine, gearbox, suspension, steering, brakes and wheels, on a show stand |
 | **Running gear** | Only the suspension, steering, brakes, drive shafts and wheels |
 | **Engine**, **Gearbox**, **Electrical** | Only that section |
 

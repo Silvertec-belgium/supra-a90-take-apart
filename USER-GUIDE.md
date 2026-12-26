@@ -51,7 +51,7 @@ You can click the part itself or its name in the picture. Use a short press: whe
 1. Press **Set up my car**.
 2. Choose where the car was sold, Europe or the United States.
 3. Pick your version. The equipment of that version is filled in for you.
-4. Check the list and change what is different on your car. For most equipment you press **Yes** or **No** on the line. For the interior, wheels, speakers and seat adjustment, press **Change** and choose from the list that opens under it. A line that differs from the factory says "Changed by you".
+4. Check the list and change what is different on your car. For most equipment you press **Yes** or **No** on the line. For the interior, wheels, speakers and seat adjustment, press **Change** and choose from the list that opens under it. **Name at the back** shows or removes the small word "Toyota" above "Supra". A line that differs from the factory says "Changed by you".
 5. Choose your paint, and the month in which the car was built if you know it.
 
 ![My car, with the equipment of the version filled in](docs/guide-mine.jpg)
@@ -108,17 +108,22 @@ Choose **Cutaway** above the picture. The car is sliced open like a show car, so
 | **From above** | Cuts flat, and takes the top away |
 | **Where to cut** | Slide to move the cut through the car |
 | **Show the other half** | Keeps the other side, and takes away the side you were looking at |
-| **Cut the engine, gearbox and wheels too** | Normally these stay whole, as on a real show car. Switch this on to look inside them as well. |
+| **Engine, gearbox and wheels: Whole** | Leaves them whole |
+| **Engine, gearbox and wheels: Cut open** | Cuts the housings open, and leaves the crankshaft, pistons, valves and gears inside whole. The view starts like this. |
+| **Engine, gearbox and wheels: In half** | Cuts everything in half, also what is inside |
+| **Let the engine run** | Starts the engine, so you see the pistons and the crankshaft move |
 
-| Everything cut open | From above |
+| Engine and gearbox cut open | From above |
 |---|---|
 | ![The engine and the gearbox cut open in the car](docs/cutaway-engine.jpg) | ![Blue Supra without its upper half, seen from above](docs/cutaway-top.jpg) |
 
-You can still click a part for its name, number and price, start the engine and change the place or the color. The buttons Assembled, See-through, Exploded and Laid out are not there in this view. They come back when you choose another one. The first time, the button can say "Cutting…" for a moment.
+You can still click a part for its name, number and price, start the engine and change the place or the color. The buttons Assembled, See-through, Exploded and Laid out are not there in this view. They come back when you choose another one. The first time, a see-through screen can show for a moment how far the page is with cutting. After that the view opens straight away.
+
+![The see-through loading screen, with how far the page is](docs/guide-loading.jpg)
 
 ### Rolling chassis: the car without its body
 
-Choose **Rolling chassis** above the picture. You see the complete base that the car stands and drives on: the bare lower body, the engine and gearbox, the exhaust, the fuel tank, the suspension, the steering, the brakes and the wheels.
+Choose **Rolling chassis** above the picture. You see what the car stands and drives on: the floor and the rear of the bare body, the engine and gearbox, the exhaust, the fuel tank, the suspension, the steering, the brakes and the wheels.
 
 ![The rolling chassis on the screen](docs/guide-rolling.jpg)
 
@@ -128,7 +133,7 @@ Choose **Rolling chassis** above the picture. You see the complete base that the
 |---|---|
 | ![The bare lower body with the engine, gearbox, suspension, steering, brakes and wheels](docs/rolling-chassis.jpg) | ![All parts of the rolling chassis apart](docs/rolling-chassis-exploded.jpg) |
 
-**Good to know:** a real Supra has no separate frame. Its body is one welded shell that carries everything, so Toyota never builds it like this. This view shows the lower part of that shell, simplified, without the panels around it. **Running gear** shows even less: only the suspension, steering, brakes, drive shafts and wheels.
+**Good to know:** a real Supra has no separate frame. Its body is one welded shell that carries everything, so Toyota never builds it like this. This view shows the floor and the rear of that shell, simplified. The front of the body, the bulkhead, the engine cover and the brake booster are left out, so you can see the engine from all sides. The parts that were bolted to them are held by a show stand of black tubes and clear plates, as car makers do at a motor show. The stand is made up, and is not a Supra part. **Running gear** shows even less: only the suspension, steering, brakes, drive shafts and wheels.
 
 ### Look from inside or outside
 
@@ -156,7 +161,7 @@ The buttons below them jump to a fixed view, such as Front, Engine bay or Undern
 |---|---|
 | ![Blue Supra on a mountain road at dawn](docs/mountain-dawn.jpg) | ![Gray Supra at the coast at dusk](docs/coast-dusk.jpg) |
 
-The first visit to a place takes a moment, because it is built in your browser. The page prepares as much as it can while you do nothing. The button says "Building…" while it is busy, and you can keep looking around. If the picture is not smooth on your device, choose **Car park** or **Studio**.
+The first visit to a place takes a moment, because it is built in your browser. The page prepares as much as it can while you do nothing. If you choose a place that is not ready yet, a see-through screen shows how far it is. The next time the place opens straight away. If the picture is not smooth on your device, choose **Car park** or **Studio**.
 
 **Picture quality** decides how much work your device has to do:
 
@@ -227,7 +232,7 @@ The names and years come from Toyota's own [price list for Belgium of June 2019]
 
 ## 9. Electrical: follow the wiring
 
-Choose **Electrical** above the picture. Every circuit has its own color. Tap a circuit in the list to hide it or to show it, or tap a wire in the picture to see what it is.
+Choose **Electrical** above the picture. Every circuit has its own color. Tap a circuit in the list to hide it or to show it, or tap a wire in the picture to see what it is. The body and the glass of the lamps are see-through, so you also see the headlights, the taillights and the center rear lamp from the inside.
 
 ![The wiring of the car in colors](docs/guide-elec.jpg)
 
