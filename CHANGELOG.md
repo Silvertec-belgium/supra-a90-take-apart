@@ -2,6 +2,12 @@
 
 What is new in each version of the [3D Supra](https://silvertec-belgium.github.io/supra-a90-take-apart/). The newest version is at the top.
 
+## 2.1.1 (26 December 2026)
+
+**Solved**
+- A dark bar hung across the windshield when you looked from inside. It was an old, rough version of the windshield header panel, in the wrong place, and it is gone. The proper part is still in the diagrams (Body shell, "Roof panel and back window glass").
+- The same kind of bars showed above the rear window, along the tops of the doors and behind the seats. They are gone too.
+
 ## 2.1 (26 December 2026)
 
 **New**
