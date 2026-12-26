@@ -46,6 +46,16 @@ All pictures are made in the app itself. You choose the place, the light and the
 | **Rolling chassis** | **Rolling chassis in separate pieces** |
 | ![The floor of the car on a show stand, with the engine, gearbox, suspension, steering, brakes and wheels](docs/rolling-chassis.jpg) | ![All parts of the rolling chassis apart](docs/rolling-chassis-exploded.jpg) |
 
+**How it works inside**
+
+Under **Simulate** you see what you cannot see in a real engine. Both coolant circuits are complete, with their pumps, hoses, radiators and reservoirs. The fuel injection runs in slow motion.
+
+| Both coolant circuits, from a cold start to a hot engine | Only the cooler circuit of the charge air |
+|---|---|
+| ![The engine and the radiators with moving coolant in color, and a meter with the opening of every valve](docs/sim-coolant.jpg) | ![The heat exchanger, the electric pump, the charge air cooler and the small reservoir, with moving coolant](docs/sim-charge-air.jpg) |
+| **Six jets of fuel in one cylinder** | **The jets, seen from below** |
+| ![An injector sprays fuel in green above the piston, in slow motion](docs/sim-fuel.jpg) | ![The six jets of fuel between the valves, seen from the piston](docs/sim-fuel-below.jpg) |
+
 **A repair job, step by step**
 
 Every step takes the right parts off, and shows the torques, the part numbers and what to replace. A tag tells [where the step comes from](#where-the-repair-jobs-come-from).
@@ -110,7 +120,7 @@ The tabs do the rest:
 |---|---|
 | **View** | Show the car assembled, see-through, exploded or laid out on the floor. Choose one of six places and the time of day |
 | **Controls** | Open the doors, windows, hood and hatch, switch the lights, and lift the car |
-| **Drive** | Start the engine, change gear and steer, and watch everything move in slow motion |
+| **Simulate** | Start the engine, change gear and steer, and watch everything move in slow motion. See how the coolant warms up and how the fuel is injected |
 | **Colors** | **Outside**: pick a factory color or mix your own. **Inside**: choose the interior, with the camera in the car |
 | **Parts** | Take single parts off the car, or look up a part by name or number, with a drawing and a price |
 | **Workshop** | Strip the car, find things, follow repair jobs and keep an order list |
@@ -132,6 +142,7 @@ Every job has a tag, and every step has a small mark. With the buttons above the
 |---|---|
 | **Toyota manual** | From Toyota's repair manual for the 2020 Supra, US edition. The step names the page. The text is shortened and rewritten with AI, and Toyota did not check it. |
 | **AI-written** | Not in that manual. Written by AI from general workshop knowledge, so check it before you rely on it. A single sentence like this in a step from the manual is shown apart, as an "AI note". |
+| **BMW training** | An extra tip from a BMW training document about this engine, the B58TU, from July 2018. BMW wrote it for its own cars, and it is told in our own words. Toyota's repair manual for the Supra does not mention it. |
 | **Owner tip** | A tip from another Supra owner. It is read before it is added, but nobody tested it on your car. |
 
 At this moment, 38 of the 40 jobs are based on the manual. The front fender and the welded side panel are not in it.

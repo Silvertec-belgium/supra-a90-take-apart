@@ -9,7 +9,7 @@ Everything you can do in the [3D Supra](https://silvertec-belgium.github.io/supr
 3. [Set up your own car](#3-set-up-your-own-car)
 4. [View: take it apart, choose a place and the light](#4-view-take-it-apart-choose-a-place-and-the-light)
 5. [Controls: doors, lights and the lift](#5-controls-doors-lights-and-the-lift)
-6. [Drive: engine, gears and slow motion](#6-drive-engine-gears-and-slow-motion)
+6. [Simulate: engine, gears, coolant and fuel](#6-simulate-engine-gears-coolant-and-fuel)
 7. [Colors: outside and inside](#7-colors-outside-and-inside)
 8. [Parts: single parts, part numbers and prices](#8-parts-single-parts-part-numbers-and-prices)
 9. [Electrical: follow the wiring](#9-electrical-follow-the-wiring)
@@ -131,7 +131,7 @@ Choose **Rolling chassis** above the picture. You see what the car stands and dr
 
 ![The rolling chassis on the screen](docs/guide-rolling.jpg)
 
-**See-through**, **Exploded** and **Laid out** work here too. Under **Drive** you can start the engine, change gear and steer, and watch everything move.
+**See-through**, **Exploded** and **Laid out** work here too. Under **Simulate** you can start the engine, change gear and steer, and watch everything move.
 
 | In the garage | In separate pieces |
 |---|---|
@@ -184,9 +184,9 @@ The page remembers your choice.
 
 These buttons work on the whole car. If you are looking at the engine, press **Show the whole car** first.
 
-## 6. Drive: engine, gears and slow motion
+## 6. Simulate: engine, gears, coolant and fuel
 
-![The gearbox in fourth gear, with the Drive buttons next to it](docs/guide-drive.jpg)
+![The gearbox in fourth gear, with the Simulate buttons next to it](docs/guide-simulate.jpg)
 
 1. Press **Start engine**. **Sound** switches the engine sound on.
 2. Open **Throttle, slow motion** and move **Throttle** to raise the engine speed.
@@ -203,6 +203,42 @@ These buttons work on the whole car. If you are looking at the engine, press **S
 5. Under **Road** you can steer and let the wheels drive over bumps, to see the suspension work.
 
 **What flows through it** shows air, exhaust gas, coolant and more moving through the engine. Choose **Engine** or **Gearbox** above the picture, or **See-through** under View, to look inside while it runs. **Cutaway**, **Engine** and **Electrical** stay on while something flows. **Gearbox** stays on for the power, and shows the whole car for the rest.
+
+### Coolant, from cold to hot
+
+Open **Coolant, cold to hot** and press **Start from cold**. Only the parts of the cooling stay in the picture, and the engine starts cold. In less than a minute it warms up, and you see where the coolant goes. **Stop**, the cross in the picture or the Esc key brings you back to where you were.
+
+![Both coolant circuits with moving coolant, and the meter with the valves](docs/sim-coolant.jpg)
+
+The car has two separate circuits. Show **Both**, only the **Engine** or only the **Charge air**:
+
+| Circuit | Where the coolant goes | Colors |
+|---|---|---|
+| **Engine**, the hot one | The mechanical pump, the cylinder head and the engine block, the turbo with its small electric pump, the oil cooler, the heater, the radiator with the two side radiators, and the large round reservoir | Blue is cold, red is hot |
+| **Charge air**, the cooler one | The heat exchanger at the front, the electric pump under the intake manifold, the charge air cooler inside the intake manifold, and the small reservoir | Green-blue is cool, yellow is warm |
+
+The meter in the picture shows how far each valve is open. Choose a phase yourself, or move the slider **From cold to hot**:
+
+| Phase | What happens |
+|---|---|
+| **Cold start** | All valves are closed. The coolant only circles inside the pump, so the engine warms up fast. Above 3,000 rpm the relief valve in the pump closes. |
+| **Warming up** | The cylinder head, the turbo, the oil cooler and the heater get coolant. The engine block does not yet. That is called split cooling. |
+| **Warm** | The radiators join in. Move the **Throttle** up, and the valve of the engine block opens too. |
+| **Full cooling** | Everything goes through the radiators, and the heater is almost shut. |
+
+![Only the circuit of the charge air](docs/sim-charge-air.jpg)
+
+**Good to know:** the phases and the valves follow a BMW training document for this engine. It was written for BMW models without side radiators, so in this app those open together with the main radiator. The routes follow the hoses in Toyota's repair manual. The flow direction in the circuit of the charge air comes from how those hoses connect, and the speed of its pump is an estimate.
+
+### Fuel injection
+
+Open **Fuel injection** and press **Show the injection**. The injectors spray the fuel in green, straight into the cylinders, in step with the pistons, the valves and the spark. A drop in the meter shows which cylinder gets fuel, and the word below the number tells which stroke it is in. Look at **All six**, at **One cylinder**, or **From below**, where you see the six jets of one injector. **Slow motion** and **Throttle** work here too.
+
+| One cylinder | From below |
+|---|---|
+| ![An injector sprays fuel above the piston](docs/sim-fuel.jpg) | ![The six jets of fuel between the valves](docs/sim-fuel-below.jpg) |
+
+**Good to know:** the exact moment of the injection is an estimate.
 
 ## 7. Colors: outside and inside
 
@@ -271,7 +307,7 @@ The view stays on when you move the camera. Under **Camera** you can choose Fron
 3. Each step shows its torques and the parts to replace. Below it is the list of all steps, where you can jump to another one.
 4. The last step puts everything back, with the new single-use parts in orange.
 
-A tag shows whether a job comes from Toyota's repair manual, is written by AI, or has a tip from another owner. [What the tags mean](README.md#where-the-repair-jobs-come-from). Did you do the job yourself? Press **Share your own tip** in that step.
+A tag shows whether a job comes from Toyota's repair manual, is written by AI, or has a tip from another owner. In the cooling and injector jobs, **BMW training** marks an extra tip from a BMW document about this engine. [What the tags mean](README.md#where-the-repair-jobs-come-from). Did you do the job yourself? Press **Share your own tip** in that step.
 
 **Order** is your list of part numbers. You can copy it or print it, and take it to your dealer. It stays in your own browser.
 

@@ -2,6 +2,25 @@
 
 What is new in each version of the [3D Supra](https://silvertec-belgium.github.io/supra-a90-take-apart/). The newest version is at the top.
 
+## 2.3 (26 December 2026)
+
+See what happens inside the engine: the coolant from a cold start to a hot engine, and the fuel injection in slow motion.
+
+**New**
+- **Coolant, cold to hot**: a moving simulation of both coolant circuits, with all pumps, hoses, radiators and reservoirs. A meter shows how far every valve is open. Show both circuits, only the engine, or only the charge air.
+- **Fuel injection**: the six jets of every injector in slow motion, in step with the pistons, the valves and the spark. Look at all six cylinders, at one cylinder, or from below.
+- **Workshop**: extra tips from a BMW training document about this engine, with their own tag **BMW training**. They are in the jobs for the coolant, the water pump, the electric coolant pumps and the injectors.
+
+**Changed**
+- **Drive** is now called **Simulate**, because there is much more in it than driving.
+- Better explanations for more than ten parts, such as the coolant pumps, the injectors, the engine block, the timing chain and the sensors.
+- The step about the coolant in the tour now shows both circuits.
+
+**Fixed**
+- **What flows through it, Coolant**: the coolant went around in one long loop, first through the engine block and then through the cylinder head. In the real engine those two are cooled side by side, and each has its own way. The circuit of the charge air was missing, and is there now.
+- Several coolant hoses did not reach the side radiators, the main radiator, the heat exchanger or the pump. Now they do.
+- The seal of the chain tensioner was a thin ring. This engine has a sleeve that is 12.5 mm high.
+
 ## 2.2.3 (26 December 2026)
 
 Nothing floats in the **Rolling chassis** view anymore, and both coolant reservoirs are now complete.
