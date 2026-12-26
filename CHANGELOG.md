@@ -2,6 +2,27 @@
 
 What is new in each version of the [3D Supra](https://silvertec-belgium.github.io/supra-a90-take-apart/). The newest version is at the top.
 
+## 2.1.7 (26 December 2026)
+
+All gears of the gearbox were checked in every view against the published tables of this ZF 8HP51: the right brakes and clutches close in P, R, N and 1 to 8, and all shafts turn at the right speed.
+
+**New**
+- Drive: the letters **A** to **E** below the gears show which brakes and clutches are closed, in every view.
+- Gearbox: the parking lock. In P a pawl drops between the teeth of the ring on the output shaft, and in all other gears it is lifted. Before, P and N looked the same.
+
+**Changed**
+- Drive: when you pick gear 3 to 8 yourself, the car gets a little gas and quickly reaches a speed that suits the gear. Before, it crept at walking pace and the gears hardly turned.
+- Gearbox: during a shift, the shafts now change speed gradually while one clutch opens and the next one closes.
+- **Running gear** no longer shows the wires and electrical parts of the rest of the car. They have their own view: **Electrical**.
+
+**Solved**
+- Drive: the gear you picked, 1 to 8, was not marked on its button.
+- **Laid out** at the coast: the bumpers and the hood lay against the lampposts and the edge of the quay. The parts now lie about 1 m clear of the lampposts and use the free space on the other side.
+- **Laid out** on the mountain road: the hoses lay in the slope beside the road. The rows now lie closer together, all on the road.
+- **Laid out** in the city street: on a wide screen the roof of a house hid everything. The houses on your side of the street now step aside when you look down from above.
+- **Laid out** in **Running gear**: nothing was visible the first time.
+- **Laid out** was measured in all six places and for every view: no part touches a lamppost, wall, curb or slope any more.
+
 ## 2.1.6 (26 December 2026)
 
 **Solved**

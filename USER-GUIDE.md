@@ -83,7 +83,7 @@ The page starts with a European 3.0 from 2019 with left-hand drive, model code D
 | **Assembled** | The car as it is on the road |
 | **See-through** | A faint body, with everything inside it |
 | **Exploded** | All parts apart, each in its own direction. With the slider **Take apart** you decide how far. |
-| **Laid out** | Every part next to each other on the floor, in the place you chose |
+| **Laid out** | Every part next to each other on the floor, in the place you chose. The parts stay clear of lampposts, walls and slopes |
 
 ![All parts laid out on the floor](docs/guide-layout.jpg)
 
@@ -185,12 +185,19 @@ These buttons work on the whole car. If you are looking at the engine, press **S
 
 ## 6. Drive: engine, gears and slow motion
 
-![The running engine in slow motion](docs/guide-drive.jpg)
+![The gearbox in fourth gear, with the Drive buttons next to it](docs/guide-drive.jpg)
 
 1. Press **Start engine**. **Sound** switches the engine sound on.
 2. Move **Throttle** to raise the engine speed.
 3. **Slow motion** decides how slowly you see everything turn. The speeds in the figures stay real.
-4. Choose a **Gear**. In D the car shifts by itself, with 1 to 8 you choose. The text below tells which clutches and brakes in the gearbox are closed. In the **Gearbox** view they glow softly.
+4. Choose a **Gear**. In D the car shifts by itself, with 1 to 8 you choose. The letters **A** to **E** below the buttons are the brakes and clutches in the gearbox: a red line marks the ones that are closed. The text says the same in words. In the **Gearbox** view the closed ones also glow softly.
+   - From gear 3 up, the car gets a little gas and is brought to a speed that suits the gear, so you can see everything turn.
+   - In **P** a small lever, the pawl, drops between the teeth of the ring on the output shaft. That is the parking lock. In all other gears it is lifted.
+
+   | Gear | P, N | R | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
+   |---|---|---|---|---|---|---|---|---|---|---|
+   | **Closed** | A B | A B D | A B C | A B E | B C E | B D E | B C D | C D E | A C D | A D E |
+
 5. Under **Road** you can steer and let the wheels drive over bumps, to see the suspension work.
 
 **See what flows through it** shows air, exhaust gas, coolant and more moving through the engine. Choose **Engine** or **Gearbox** above the picture, or **See-through** under View, to look inside while it runs.
