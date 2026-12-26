@@ -2,6 +2,19 @@
 
 What is new in each version of the [3D Supra](https://silvertec-belgium.github.io/supra-a90-take-apart/). The newest version is at the top.
 
+## 2.3.2 (26 December 2026)
+
+The exhaust is now like that of the real six-cylinder. Thanks to the member of the SupraMKV forum who saw the mistake.
+
+**Fixed**
+- **Exhaust**: the model had only one pipe to the rear muffler. The real 3.0 has two. One pipe now runs from the catalytic converter to the middle muffler. From there, two pipes go around both sides of the differential into the rear muffler. Pipes and mufflers are all made of the same stainless steel. The shapes follow Toyota's own drawings and the workshop manual.
+- **Clamps, hangers and exhaust flap motor**: they now sit where Toyota's drawings show them, also in the drawings under **Parts**.
+- **What flows through it, Exhaust gas**: the gas now splits over the two pipes.
+- **Underneath**: the covers are open along the exhaust, so you can see it from below. The floor on the right side has a recess for the front pipe, and the brake lines run beside it.
+
+**Changed**
+- New photos of the cutaway and the rolling chassis, and two of the exhaust, in the README and the user guide.
+
 ## 2.3.1 (26 December 2026)
 
 **Removed**

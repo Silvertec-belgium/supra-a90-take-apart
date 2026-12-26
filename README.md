@@ -45,6 +45,8 @@ All pictures are made in the app itself. You choose the place, the light and the
 | ![White Supra sliced lengthwise, with the cut edges painted red](docs/cutaway-red.jpg) | ![Blue Supra without its upper half, seen from above](docs/cutaway-top.jpg) |
 | **Rolling chassis** | **Rolling chassis in separate pieces** |
 | ![The floor of the car on a show stand, with the engine, gearbox, suspension, steering, brakes and wheels](docs/rolling-chassis.jpg) | ![All parts of the rolling chassis apart](docs/rolling-chassis-exploded.jpg) |
+| **The exhaust, from below on the lift** | **The exhaust gas on its way out** |
+| ![Red Supra on the lift in the garage, with two exhaust pipes that go around the differential into the rear muffler](docs/exhaust-below.jpg) | ![The running gear with the exhaust, and dashed lines that split over the two pipes](docs/sim-exhaust.jpg) |
 
 **How it works inside**
 

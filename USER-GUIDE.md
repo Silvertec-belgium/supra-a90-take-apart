@@ -179,7 +179,7 @@ The page remembers your choice.
 
 ## 5. Controls: doors, lights and the lift
 
-- **Open:** hood, boot, both doors and the windows. **Lift the car** puts it on a two-post lift, so that you can look underneath.
+- **Open:** hood, boot, both doors and the windows. **Lift the car** puts it on a two-post lift, so that you can look underneath. You see the whole exhaust there: one pipe from the engine to the middle muffler, and two pipes from there to the rear muffler.
 - **Lights:** headlights, high beam, rear fog light, brake lights, reverse light, hazard lights and both turn signals.
 
 These buttons work on the whole car. If you are looking at the engine, press **Show the whole car** first.
@@ -202,7 +202,11 @@ These buttons work on the whole car. If you are looking at the engine, press **S
 
 5. Under **Road** you can steer and let the wheels drive over bumps, to see the suspension work.
 
-**What flows through it** shows air, exhaust gas, coolant and more moving through the engine. Choose **Engine** or **Gearbox** above the picture, or **See-through** under View, to look inside while it runs. **Cutaway**, **Engine** and **Electrical** stay on while something flows. **Gearbox** stays on for the power, and shows the whole car for the rest.
+**What flows through it** shows air, exhaust gas, coolant and more moving through the engine. Choose **Engine** or **Gearbox** above the picture, or **See-through** under View, to look inside while it runs. **Cutaway**, **Engine** and **Electrical** stay on while something flows. **Gearbox** stays on for the power, and shows the whole car for the rest. Choose **Exhaust gas** with **Running gear** to follow the exhaust to the back, where the gas splits over two pipes.
+
+| The exhaust, from below on the lift | The exhaust gas on its way out |
+|---|---|
+| ![Red Supra on the lift in the garage, with two exhaust pipes that go around the differential into the rear muffler](docs/exhaust-below.jpg) | ![The running gear with the exhaust, and dashed lines that split over the two pipes](docs/sim-exhaust.jpg) |
 
 ### Coolant, from cold to hot
 
