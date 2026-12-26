@@ -10,7 +10,7 @@ Everything you can do in the [3D Supra](https://silvertec-belgium.github.io/supr
 4. [View: take it apart, choose a place and the light](#4-view-take-it-apart-choose-a-place-and-the-light)
 5. [Controls: doors, lights and the lift](#5-controls-doors-lights-and-the-lift)
 6. [Drive: engine, gears and slow motion](#6-drive-engine-gears-and-slow-motion)
-7. [Paint: colors and the interior](#7-paint-colors-and-the-interior)
+7. [Colors: outside and inside](#7-colors-outside-and-inside)
 8. [Parts: single parts, part numbers and prices](#8-parts-single-parts-part-numbers-and-prices)
 9. [Electrical: follow the wiring](#9-electrical-follow-the-wiring)
 10. [Workshop: strip, find, repair and order](#10-workshop-strip-find-repair-and-order)
@@ -28,6 +28,7 @@ Open the [3D Supra](https://silvertec-belgium.github.io/supra-a90-take-apart/) i
 - **Top right:** set up your own car, take the tour, switch between a light and a dark screen, and open the help.
 - **Above the picture:** choose the whole car, the [cutaway](#cutaway-slice-the-car-open), the [rolling chassis](#rolling-chassis-the-car-without-its-body), the running gear, the engine, the gearbox or the electrical system.
 - **Right side:** six tabs with everything you can do. On a phone they are at the bottom.
+- **Lines with a round arrow:** tap a line to open it, and tap it again to close it. A closed line shows what is chosen now, such as **Place: Coast**. When there is no room for all open lines, another one closes by itself, so you scroll as little as possible.
 - **In the picture, bottom right:** buttons to zoom, to move the camera, to go back to the first view and to hide all controls.
 
 **New here?** Press **Take the tour**. It explains step by step how the engine, the gearbox and the running gear work, while they move in front of you.
@@ -51,8 +52,8 @@ You can click the part itself or its name in the picture. Use a short press: whe
 1. Press **Set up my car**.
 2. Choose where the car was sold, Europe or the United States.
 3. Pick your version. The equipment of that version is filled in for you.
-4. Check the list and change what is different on your car. For most equipment you press **Yes** or **No** on the line. For the interior, wheels, speakers and seat adjustment, press **Change** and choose from the list that opens under it. **Name at the back** shows or removes the small word "Toyota" above "Supra". A line that differs from the factory says "Changed by you".
-5. Choose your paint, and the month in which the car was built if you know it.
+4. Open **Equipment** and change what is different on your car. For most equipment you press **Yes** or **No** on the line. For the interior, wheels, speakers and seat adjustment, press **Change** and choose from the list that opens under it. **"Toyota" above "Supra"**, under **Details**, shows or removes that small name at the back. A line that differs from the factory says "Changed by you".
+5. Open **Paint** to choose your color. Under **Details** you can fill in the month in which the car was built, if you know it.
 
 ![My car, with the equipment of the version filled in](docs/guide-mine.jpg)
 
@@ -76,13 +77,13 @@ The page starts with a European 3.0 from 2019 with left-hand drive, model code D
 
 ## 4. View: take it apart, choose a place and the light
 
-**Show it as**
+The four buttons at the top decide how you see the car:
 
 | Button | What you see |
 |---|---|
 | **Assembled** | The car as it is on the road |
 | **See-through** | A faint body, with everything inside it |
-| **Exploded** | All parts apart, each in its own direction. With the slider **Take apart** you decide how far. |
+| **Exploded** | All parts apart, each in its own direction. Open **Part names, take apart** for the slider that decides how far. |
 | **Laid out** | Every part next to each other on the floor, in the place you chose. The parts stay clear of lampposts, walls and slopes |
 
 ![All parts laid out on the floor](docs/guide-layout.jpg)
@@ -93,7 +94,7 @@ This also works for one section. Choose **Engine**, **Gearbox**, **Running gear*
 |---|---|
 | ![The engine in separate pieces](docs/engine-exploded.jpg) | ![The transmission in separate pieces](docs/gearbox-exploded.jpg) |
 
-**Show part names** puts names next to the parts. **Add part numbers** adds the numbers. **Put everything back** makes the car whole again.
+Open **Part names, take apart** for more: **Show part names** puts names next to the parts, and **Add part numbers** adds the numbers. **Put everything back** makes the car whole again.
 
 ### Cutaway: slice the car open
 
@@ -107,12 +108,12 @@ Choose **Cutaway** above the picture. The car is sliced open like a show car, so
 | **Crosswise** | Cuts from left to right, and takes the front away |
 | **From above** | Cuts flat, and takes the top away |
 | **Where to cut** | Slide to move the cut through the car |
-| **Show the other half** | Keeps the other side, and takes away the side you were looking at |
-| **Engine, gearbox and wheels: Whole** | Leaves them whole |
-| **Engine, gearbox and wheels: Cut open** | Cuts the housings open, and leaves the crankshaft, pistons, valves and gears inside whole. The view starts like this. |
-| **Engine, gearbox and wheels: In half** | Cuts everything in half, also what is inside |
+| **Engine and gearbox: Whole** | Leaves the engine, the gearbox and the wheels whole |
+| **Engine and gearbox: Cut open** | Cuts the housings open, and leaves the crankshaft, pistons, valves and gears inside whole. The view starts like this. |
+| **Engine and gearbox: In half** | Cuts everything in half, also what is inside |
 | **Cut edges** | **Real material** shows bare metal or plastic under the paint, and the own color of every other part. The view starts like this. **Painted red** marks the cut, or white when the car itself is red. |
-| **Let the engine run** | Starts the engine, so you see the pistons and the crankshaft move |
+| **Let the engine run** | Under **Engine and gearbox**. Starts the engine, so you see the pistons and the crankshaft move |
+| **Show the other half** | Under **Cut edges**. Keeps the other side, and takes away the side you were looking at |
 
 | Engine and gearbox cut open | From above |
 |---|---|
@@ -140,7 +141,7 @@ Choose **Rolling chassis** above the picture. You see what the car stands and dr
 
 ### Look from inside or outside
 
-**Camera** starts with two buttons that move you in and out of the car. The highlighted one shows where you are now:
+Open **Camera**. It starts with two buttons that move you in and out of the car. The highlighted one shows where you are now:
 
 - **Look from inside** takes you to the driver's seat. In the exploded car the camera rises with the dashboard and the seats, so you still look at the interior, also while you move the slider.
 - **Look from outside** brings you back to the spot where you were before.
@@ -188,9 +189,9 @@ These buttons work on the whole car. If you are looking at the engine, press **S
 ![The gearbox in fourth gear, with the Drive buttons next to it](docs/guide-drive.jpg)
 
 1. Press **Start engine**. **Sound** switches the engine sound on.
-2. Move **Throttle** to raise the engine speed.
+2. Open **Throttle, slow motion** and move **Throttle** to raise the engine speed.
 3. **Slow motion** decides how slowly you see everything turn. The speeds in the figures stay real.
-4. Choose a **Gear**. In D the car shifts by itself, with 1 to 8 you choose. The letters **A** to **E** below the buttons are the brakes and clutches in the gearbox: a red line marks the ones that are closed. The text says the same in words. In the **Gearbox** view the closed ones also glow softly.
+4. Open **Gear** and choose one. In D the car shifts by itself, with 1 to 8 you choose. The letters **A** to **E** below the buttons are the brakes and clutches in the gearbox: a red line marks the ones that are closed. The text says the same in words. In the **Gearbox** view the closed ones also glow softly.
    - From gear 3 up, the car gets a little gas and is brought to a speed that suits the gear, so you can see everything turn.
    - In **P** a small lever, the pawl, drops between the teeth of the ring on the output shaft. That is the parking lock. In all other gears it is lifted.
 
@@ -200,15 +201,19 @@ These buttons work on the whole car. If you are looking at the engine, press **S
 
 5. Under **Road** you can steer and let the wheels drive over bumps, to see the suspension work.
 
-**See what flows through it** shows air, exhaust gas, coolant and more moving through the engine. Choose **Engine** or **Gearbox** above the picture, or **See-through** under View, to look inside while it runs.
+**What flows through it** shows air, exhaust gas, coolant and more moving through the engine. Choose **Engine** or **Gearbox** above the picture, or **See-through** under View, to look inside while it runs.
 
-## 7. Paint: colors and the interior
+## 7. Colors: outside and inside
 
-Choose a factory color, or mix your own color in a solid, metallic or matte finish. Your last color is remembered.
+The switch at the top has two sides: **Outside** for the paint and **Inside** for the interior. The camera goes along: with **Inside** it moves into the car, and with **Outside** it goes back to where you were.
+
+**Outside:** choose a factory color. Its name is above the colors. The rainbow circle with the **+** is for your own color: pick any shade, or type a color code, in a solid, metallic or matte finish. Your last color is remembered.
+
+![Your own color, with the shades and the finish](docs/guide-colors.jpg)
+
+**Inside:** choose the seats and trim.
 
 ![The choice of interiors, seen from inside](docs/guide-paint.jpg)
-
-Under **Interior** you choose the seats and trim. To see them from the driver's seat, choose **Look from inside** under **View**.
 
 | Interior | Which cars had it |
 |---|---|
@@ -242,7 +247,7 @@ The names and years come from Toyota's own [price list for Belgium of June 2019]
 
 ## 9. Electrical: follow the wiring
 
-Choose **Electrical** above the picture. Every circuit has its own color. Tap a circuit in the list to hide it or to show it, or tap a wire in the picture to see what it is. The body and the glass of the lamps are see-through, so you also see the headlights, the taillights and the center rear lamp from the inside.
+Choose **Electrical** above the picture. Every circuit has its own color. Open **Circuits** for the list. Tap a circuit to hide it or to show it, or tap a wire in the picture to see what it is. The body and the glass of the lamps are see-through, so you also see the headlights, the taillights and the center rear lamp from the inside.
 
 ![The wiring of the car in colors](docs/guide-elec.jpg)
 
@@ -273,7 +278,8 @@ A tag shows whether a job comes from Toyota's repair manual, is written by AI, o
 
 <img src="docs/guide-phone.jpg" alt="The page on a phone" width="260">
 
-- The tabs are at the bottom of the screen. Pull the panel down with the small bar above it to see more of the car.
+- The tabs are at the bottom of the screen. On a small screen usually one line is open at a time. When you open another, the first one closes.
+- Pull the panel down with the small bar above it to see more of the car.
 - The button with four arrows in the picture opens arrow buttons to move the camera.
 - The button at the bottom right of the picture hides all controls.
 

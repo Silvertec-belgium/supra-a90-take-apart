@@ -111,7 +111,7 @@ The tabs do the rest:
 | **View** | Show the car assembled, see-through, exploded or laid out on the floor. Choose one of six places and the time of day |
 | **Controls** | Open the doors, windows, hood and hatch, switch the lights, and lift the car |
 | **Drive** | Start the engine, change gear and steer, and watch everything move in slow motion |
-| **Paint** | Pick a factory color or mix your own, and choose the interior |
+| **Colors** | **Outside**: pick a factory color or mix your own. **Inside**: choose the interior, with the camera in the car |
 | **Parts** | Take single parts off the car, or look up a part by name or number, with a drawing and a price |
 | **Workshop** | Strip the car, find things, follow repair jobs and keep an order list |
 

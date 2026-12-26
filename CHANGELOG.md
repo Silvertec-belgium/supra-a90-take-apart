@@ -2,6 +2,21 @@
 
 What is new in each version of the [3D Supra](https://silvertec-belgium.github.io/supra-a90-take-apart/). The newest version is at the top.
 
+## 2.2 (26 December 2026)
+
+Much less scrolling. On a phone, View went from more than three screens long to less than one and a half, and Colors needs almost no scrolling.
+
+**New**
+- **Fold-out lines** in View, Controls, Drive and My car. Every line shows what is chosen now, such as the place or the light, and has a round arrow. Tap it to open it. When there is no room for all open lines, another one closes by itself.
+- **Colors** takes the place of Paint, with a switch at the top: **Outside** for the paint and **Inside** for the interior. The camera goes along into the car and back.
+- Your own color is behind the rainbow circle with the **+**.
+
+**Changed**
+- The lists in Parts and Workshop have the same round arrow, so you can see that they open.
+- Electrical: the circuits stand in two columns.
+- My car: the equipment and the paint are fold-out lines. The month and the name at the back are together under **Details**.
+- When you choose another view, such as Cutaway, the menu starts at the top again.
+
 ## 2.1.7 (26 December 2026)
 
 All gears of the gearbox were checked in every view against the published tables of this ZF 8HP51: the right brakes and clutches close in P, R, N and 1 to 8, and all shafts turn at the right speed.
