@@ -6,24 +6,19 @@ This is a hobby project, so there are no dates and no promises. The order can ch
 
 | | When | What it is about |
 |---|---|---|
-| 🔴 | [Very short term](#very-short-term) | Version 2.1, being built now |
+| 🔴 | [Very short term](#very-short-term) | The next version |
 | 🟠 | [Middle term](#middle-term) | Getting the app ready for more than one Supra |
 | 🔵 | [Long term](#long-term-all-other-models) | The 32 other models |
 | ⚪ | [Extremely long term](#extremely-long-term) | Big ideas that may never happen |
 
 ## Very short term
 
-Being built now, for version 2.1.
+Next in line, now that [version 2.1](CHANGELOG.md) is finished.
 
-- **Cutaway**: the housings of the engine and gearbox are cut open, and the pistons and gears inside stay whole.
-- **Rolling chassis**: fewer body parts, and a stand that holds what would otherwise float.
-- **Faster first click**, with a loading screen while a view is prepared.
-- **Electrical**: see-through lamps, and the center rear lamp.
-- **My car**: choose whether the small "Toyota" name is on the back.
+- **[Choose your car by its model code.](https://github.com/Silvertec-belgium/supra-a90-take-apart/issues/1)** My car shows all 33 models, and tells which ones are ready.
 
 ## Middle term
 
-- **[Choose your car by its model code.](https://github.com/Silvertec-belgium/supra-a90-take-apart/issues/1)** My car shows all 33 models, and tells which ones are ready.
 - **[Room for more models.](https://github.com/Silvertec-belgium/supra-a90-take-apart/issues/2)** Load only what is different for your car, so the page does not get slower with every model.
 - **[Fewer estimates.](https://github.com/Silvertec-belgium/supra-a90-take-apart/issues/3)** Put hoses, thin wires and small parts in their exact place, with photos of real cars.
 - **[Tested on real phones and tablets](https://github.com/Silvertec-belgium/supra-a90-take-apart/issues/4)**, with the picture quality set right for each.
