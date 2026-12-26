@@ -2,6 +2,14 @@
 
 What is new in each version of the [3D Supra](https://silvertec-belgium.github.io/supra-a90-take-apart/). The newest version is at the top.
 
+## 2.1.3 (26 December 2026)
+
+**New**
+- Cutaway: choose how the **Cut edges** look. **Painted red** marks the cut, as on a show car (white in a red car). **Real material** shows what is really there: bare metal or plastic under the paint, and the own color of every other part.
+
+**Solved**
+- Cutaway: with **Let the engine run** on, the engine only moved while you turned or zoomed the view. It now keeps running.
+
 ## 2.1.2 (26 December 2026)
 
 **Solved**

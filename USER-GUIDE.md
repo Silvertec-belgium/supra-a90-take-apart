@@ -97,7 +97,7 @@ This also works for one section. Choose **Engine**, **Gearbox**, **Running gear*
 
 ### Cutaway: slice the car open
 
-Choose **Cutaway** above the picture. The car is sliced open like a show car, so you look straight into the engine bay, the interior and the luggage space. The cut edges are painted red, or white when the car itself is red.
+Choose **Cutaway** above the picture. The car is sliced open like a show car, so you look straight into the engine bay, the interior and the luggage space. The cut edges are painted red, or white when the car itself is red. You can also show the real material.
 
 ![The cutaway on the screen, with the buttons and the slider](docs/guide-cut.jpg)
 
@@ -111,11 +111,14 @@ Choose **Cutaway** above the picture. The car is sliced open like a show car, so
 | **Engine, gearbox and wheels: Whole** | Leaves them whole |
 | **Engine, gearbox and wheels: Cut open** | Cuts the housings open, and leaves the crankshaft, pistons, valves and gears inside whole. The view starts like this. |
 | **Engine, gearbox and wheels: In half** | Cuts everything in half, also what is inside |
+| **Cut edges** | **Painted red** marks the cut, or white when the car itself is red. **Real material** shows bare metal or plastic under the paint, and the own color of every other part. |
 | **Let the engine run** | Starts the engine, so you see the pistons and the crankshaft move |
 
 | Engine and gearbox cut open | From above |
 |---|---|
 | ![The engine and the gearbox cut open in the car](docs/cutaway-engine.jpg) | ![Blue Supra without its upper half, seen from above](docs/cutaway-top.jpg) |
+| **The whole car, cut edges red** | **Cut edges in the real material** |
+| ![White Supra sliced lengthwise, with red cut edges](docs/cutaway.jpg) | ![The same engine with the cut edges in bare metal instead of red](docs/cutaway-real.jpg) |
 
 You can still click a part for its name, number and price, start the engine and change the place or the color. The buttons Assembled, See-through, Exploded and Laid out are not there in this view. They come back when you choose another one. The first time, a see-through screen can show for a moment how far the page is with cutting. After that the view opens straight away.
 
