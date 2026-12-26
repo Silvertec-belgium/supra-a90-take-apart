@@ -53,8 +53,8 @@ Under **Simulate** you see what you cannot see in a real engine. Both coolant ci
 | Both coolant circuits, from a cold start to a hot engine | Only the cooler circuit of the charge air |
 |---|---|
 | ![The engine and the radiators with moving coolant in color, and a meter with the opening of every valve](docs/sim-coolant.jpg) | ![The heat exchanger, the electric pump, the charge air cooler and the small reservoir, with moving coolant](docs/sim-charge-air.jpg) |
-| **Six jets of fuel in one cylinder** | **The jets, seen from below** |
-| ![An injector sprays fuel in green above the piston, in slow motion](docs/sim-fuel.jpg) | ![The six jets of fuel between the valves, seen from the piston](docs/sim-fuel-below.jpg) |
+| **Fuel injection in all six cylinders** | **The six jets, seen from below** |
+| ![The six pistons on the crankshaft, with an injector that sprays fuel in green above one of them](docs/sim-fuel.jpg) | ![The six jets of fuel between the valves, seen from the piston](docs/sim-fuel-below.jpg) |
 
 **A repair job, step by step**
 

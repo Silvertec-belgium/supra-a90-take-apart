@@ -232,11 +232,11 @@ The meter in the picture shows how far each valve is open. Choose a phase yourse
 
 ### Fuel injection
 
-Open **Fuel injection** and press **Show the injection**. The injectors spray the fuel in green, straight into the cylinders, in step with the pistons, the valves and the spark. A drop in the meter shows which cylinder gets fuel, and the word below the number tells which stroke it is in. Look at **All six**, at **One cylinder**, or **From below**, where you see the six jets of one injector. **Slow motion** and **Throttle** work here too.
+Open **Fuel injection** and press **Show the injection**. The injectors spray the fuel in green, straight into the cylinders, in step with the pistons, the valves and the spark. A drop in the meter shows which cylinder gets fuel, and the word below the number tells which stroke it is in. Look at **All six** cylinders, or **From below**, where you see the six jets of one injector. **Slow motion** and **Throttle** work here too.
 
-| One cylinder | From below |
+| All six | From below |
 |---|---|
-| ![An injector sprays fuel above the piston](docs/sim-fuel.jpg) | ![The six jets of fuel between the valves](docs/sim-fuel-below.jpg) |
+| ![The six pistons on the crankshaft, with an injector that sprays fuel above one of them](docs/sim-fuel.jpg) | ![The six jets of fuel between the valves](docs/sim-fuel-below.jpg) |
 
 **Good to know:** the exact moment of the injection is an estimate.
 

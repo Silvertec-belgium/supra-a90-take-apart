@@ -2,6 +2,14 @@
 
 What is new in each version of the [3D Supra](https://silvertec-belgium.github.io/supra-a90-take-apart/). The newest version is at the top.
 
+## 2.3.1 (26 December 2026)
+
+**Removed**
+- **Fuel injection**: the button **One cylinder** is gone. It only moved the camera closer, and you can zoom in yourself. **All six** and **From below** stay.
+
+**Changed**
+- The photos of the fuel injection in the README and the user guide are new.
+
 ## 2.3 (26 December 2026)
 
 See what happens inside the engine: the coolant from a cold start to a hot engine, and the fuel injection in slow motion.
