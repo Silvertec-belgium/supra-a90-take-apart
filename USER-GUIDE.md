@@ -190,7 +190,7 @@ These buttons work on the whole car. If you are looking at the engine, press **S
 1. Press **Start engine**. **Sound** switches the engine sound on.
 2. Move **Throttle** to raise the engine speed.
 3. **Slow motion** decides how slowly you see everything turn. The speeds in the figures stay real.
-4. Choose a **Gear**. In D the car shifts by itself, with 1 to 8 you choose. The text below tells which clutches and brakes in the gearbox are closed.
+4. Choose a **Gear**. In D the car shifts by itself, with 1 to 8 you choose. The text below tells which clutches and brakes in the gearbox are closed. In the **Gearbox** view they glow softly.
 5. Under **Road** you can steer and let the wheels drive over bumps, to see the suspension work.
 
 **See what flows through it** shows air, exhaust gas, coolant and more moving through the engine. Choose **Engine** or **Gearbox** above the picture, or **See-through** under View, to look inside while it runs.

@@ -2,6 +2,11 @@
 
 What is new in each version of the [3D Supra](https://silvertec-belgium.github.io/supra-a90-take-apart/). The newest version is at the top.
 
+## 2.1.4 (26 December 2026)
+
+**Solved**
+- Cutaway: parts of the gearbox turned completely orange when the engine ran. It was a glow that marks the brakes and clutches in use, and it hid the plates. In the cutaway they now always keep their own color. In the **Gearbox** view the glow is much softer, so you can still see the plates.
+
 ## 2.1.3 (26 December 2026)
 
 **New**
