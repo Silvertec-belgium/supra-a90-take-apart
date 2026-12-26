@@ -31,7 +31,7 @@ Open the [3D Supra](https://silvertec-belgium.github.io/supra-a90-take-apart/) i
 - **Lines with a round arrow:** tap a line to open it, and tap it again to close it. A closed line shows what is chosen now, such as **Place: Coast**. When there is no room for all open lines, another one closes by itself, so you scroll as little as possible.
 - **In the picture, bottom right:** buttons to zoom, to move the camera, to go back to the first view and to hide all controls.
 
-**New here?** Press **Take the tour**. It explains step by step how the engine, the gearbox and the running gear work, while they move in front of you.
+**New here?** Press **Take the tour**. It explains step by step how the engine, the gearbox and the running gear work, while they move in front of you. When you close it, the car is back as you left it.
 
 ## 2. Move around the car
 
@@ -192,6 +192,7 @@ These buttons work on the whole car. If you are looking at the engine, press **S
 2. Open **Throttle, slow motion** and move **Throttle** to raise the engine speed.
 3. **Slow motion** decides how slowly you see everything turn. The speeds in the figures stay real.
 4. Open **Gear** and choose one. In D the car shifts by itself, with 1 to 8 you choose. The letters **A** to **E** below the buttons are the brakes and clutches in the gearbox: a red line marks the ones that are closed. The text says the same in words. In the **Gearbox** view the closed ones also glow softly.
+   - A lower gear at high speed is not engaged at once: the car first slows down until the gear fits.
    - From gear 3 up, the car gets a little gas and is brought to a speed that suits the gear, so you can see everything turn.
    - In **P** a small lever, the pawl, drops between the teeth of the ring on the output shaft. That is the parking lock. In all other gears it is lifted.
 
@@ -228,7 +229,7 @@ The names and years come from Toyota's own [price list for Belgium of June 2019]
 
 ## 8. Parts: single parts, part numbers and prices
 
-**On the car** lists the parts you can take off one by one. Search for a word, such as "turbo", or open a group. Tap a part to see it on the car: the hood opens or the body turns see-through when the part is hidden. The list always holds all parts. If you are looking at the engine and choose a door, the whole car comes back.
+**On the car** lists the parts you can take off one by one. Search for a word, such as "turbo", or open a group. Tap a part to see it on the car. The camera goes to the side where the part sits, and the hood opens or the body turns see-through when it is hidden. A part that is still behind something else shines through it in blue. The list always holds all parts. If you are looking at the engine and choose a door, the whole car comes back.
 
 **Part numbers** is the catalog, with more than 2,000 parts of the car.
 
@@ -273,6 +274,8 @@ The view stays on when you move the camera. Under **Camera** you can choose Fron
 A tag shows whether a job comes from Toyota's repair manual, is written by AI, or has a tip from another owner. [What the tags mean](README.md#where-the-repair-jobs-come-from). Did you do the job yourself? Press **Share your own tip** in that step.
 
 **Order** is your list of part numbers. You can copy it or print it, and take it to your dealer. It stays in your own browser.
+
+When you leave the Workshop or a drawing, the light, the camera and the running engine come back as they were.
 
 ![An order list for the front brakes with the estimated total](docs/parts-order.jpg)
 

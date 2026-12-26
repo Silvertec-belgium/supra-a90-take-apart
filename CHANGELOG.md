@@ -2,6 +2,29 @@
 
 What is new in each version of the [3D Supra](https://silvertec-belgium.github.io/supra-a90-take-apart/). The newest version is at the top.
 
+## 2.2.2 (26 December 2026)
+
+The whole app was gone through again: every view, button, drawing and workshop job, on a computer and on a phone, plus thousands of random clicks. What was wrong is fixed.
+
+**Fixed**
+- **Parts, On the car**: many parts stayed out of sight when you chose them, such as the tail lights, the seats, the tailpipes and the pistons. The camera now goes to the side where the part sits. A part behind something else shines through it in blue.
+- **Workshop** and the drawings: when you come back, the camera, the light, the lamps, the gear and the running engine are as you left them. Sitting inside, you stay inside.
+- **Workshop**: opening a drawing from a job put the whole car on top of the drawing. **Show it on the car** now also leaves the Workshop.
+- **Tour**: closing it brings back open doors, the lift, the parts you took off, the gear and the steering. You can start it from the Workshop too.
+- **Drive**: a lower gear at speed was never engaged. Now the car first slows down until the gear fits.
+- **Gearbox, exploded** showed only the oil pan. Now you see all of it.
+- The button that puts the camera back now goes to the real start of the view in Laid out, Engine and Electrical.
+- **Put everything back** from the driver's seat of an exploded or lifted car no longer leaves you floating above it.
+- **Colors, Inside** from See-through now shows the seats in their colors.
+- The rear fog light goes out together with the headlights.
+- Keys no longer move the car while the help is open.
+- After another app had used the memory of a phone, the paint could lose its reflections. They now come back.
+- Phone on its side: the text about a part covered the whole picture. It now takes the place of the list. The car also stays clear of the buttons, and the speed is readable during the tour.
+- In a small window, the text about a part no longer covers the part itself.
+
+**Changed**
+- Part numbers and Order: the price stands below the number, so names are no longer squeezed into a narrow column. Strange remarks from the Toyota catalog are left out or written in plain words.
+
 ## 2.2.1 (26 December 2026)
 
 The view you chose now stays on when you move the camera. All buttons were tried in every view.
