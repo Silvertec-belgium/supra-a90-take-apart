@@ -2,6 +2,11 @@
 
 What is new in each version of the [3D Supra](https://silvertec-belgium.github.io/supra-a90-take-apart/). The newest version is at the top.
 
+## 2.1.5 (26 December 2026)
+
+**Changed**
+- Cutaway: the cut edges now start in the **Real material**. **Painted red** is still there as the second choice.
+
 ## 2.1.4 (26 December 2026)
 
 **Solved**

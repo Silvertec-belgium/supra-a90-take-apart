@@ -40,9 +40,9 @@ All pictures are made in the app itself. You choose the place, the light and the
 
 | Cutaway, lengthwise | The engine and the gearbox, cut open |
 |---|---|
-| ![White Supra sliced lengthwise, with red cut edges](docs/cutaway.jpg) | ![The housings of the engine and the gearbox cut open, with the crankshaft, pistons and gears whole](docs/cutaway-engine.jpg) |
-| **Cut edges in the real material** | **Cutaway, from above** |
-| ![The same engine with the cut edges in bare metal instead of red](docs/cutaway-real.jpg) | ![Blue Supra without its upper half, seen from above](docs/cutaway-top.jpg) |
+| ![White Supra sliced lengthwise](docs/cutaway.jpg) | ![The housings of the engine and the gearbox cut open, with the crankshaft, pistons and gears whole](docs/cutaway-engine.jpg) |
+| **Cut edges painted red** | **Cutaway, from above** |
+| ![White Supra sliced lengthwise, with the cut edges painted red](docs/cutaway-red.jpg) | ![Blue Supra without its upper half, seen from above](docs/cutaway-top.jpg) |
 | **Rolling chassis** | **Rolling chassis in separate pieces** |
 | ![The floor of the car on a show stand, with the engine, gearbox, suspension, steering, brakes and wheels](docs/rolling-chassis.jpg) | ![All parts of the rolling chassis apart](docs/rolling-chassis-exploded.jpg) |
 
@@ -99,7 +99,7 @@ It works in recent versions of Firefox, Chrome, Edge and Safari, on a computer, 
 | Button | What you see |
 |---|---|
 | **Whole car** | The complete car |
-| **Cutaway** | The car sliced open lengthwise, crosswise or from above. A slider decides where. The engine and gearbox can be whole, cut open or in half, and the cut edges red or in the real material. |
+| **Cutaway** | The car sliced open lengthwise, crosswise or from above. A slider decides where. The engine and gearbox can be whole, cut open or in half, and the cut edges in the real material or painted red. |
 | **Rolling chassis** | The bare floor with the engine, gearbox, suspension, steering, brakes and wheels, on a show stand |
 | **Running gear** | Only the suspension, steering, brakes, drive shafts and wheels |
 | **Engine**, **Gearbox**, **Electrical** | Only that section |
