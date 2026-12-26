@@ -143,7 +143,7 @@ Choose **Rolling chassis** above the picture. You see what the car stands and dr
 
 Open **Camera**. It starts with two buttons that move you in and out of the car. The highlighted one shows where you are now:
 
-- **Look from inside** takes you to the driver's seat. In the exploded car the camera rises with the dashboard and the seats, so you still look at the interior, also while you move the slider.
+- **Look from inside** takes you to the driver's seat. In the exploded car the camera rises with the dashboard and the seats, so you still look at the interior, also while you move the slider. In **Electrical** you see the wiring around the driver's seat, and on the lift the camera goes up with the car.
 - **Look from outside** brings you back to the spot where you were before.
 
 The buttons below them jump to a fixed view, such as Front, Engine bay or Underneath. Underneath also lifts the car.
@@ -201,11 +201,11 @@ These buttons work on the whole car. If you are looking at the engine, press **S
 
 5. Under **Road** you can steer and let the wheels drive over bumps, to see the suspension work.
 
-**What flows through it** shows air, exhaust gas, coolant and more moving through the engine. Choose **Engine** or **Gearbox** above the picture, or **See-through** under View, to look inside while it runs.
+**What flows through it** shows air, exhaust gas, coolant and more moving through the engine. Choose **Engine** or **Gearbox** above the picture, or **See-through** under View, to look inside while it runs. **Cutaway**, **Engine** and **Electrical** stay on while something flows. **Gearbox** stays on for the power, and shows the whole car for the rest.
 
 ## 7. Colors: outside and inside
 
-The switch at the top has two sides: **Outside** for the paint and **Inside** for the interior. The camera goes along: with **Inside** it moves into the car, and with **Outside** it goes back to where you were.
+The switch at the top has two sides: **Outside** for the paint and **Inside** for the interior. The camera goes along: with **Inside** it moves into the car, and with **Outside** it goes back to the view and the place where you were.
 
 **Outside:** choose a factory color. Its name is above the colors. The rainbow circle with the **+** is for your own color: pick any shade, or type a color code, in a solid, metallic or matte finish. Your last color is remembered.
 
@@ -248,6 +248,8 @@ The names and years come from Toyota's own [price list for Belgium of June 2019]
 ## 9. Electrical: follow the wiring
 
 Choose **Electrical** above the picture. Every circuit has its own color. Open **Circuits** for the list. Tap a circuit to hide it or to show it, or tap a wire in the picture to see what it is. The body and the glass of the lamps are see-through, so you also see the headlights, the taillights and the center rear lamp from the inside.
+
+The view stays on when you move the camera. Under **Camera** you can choose Front, Side, Rear, Top, Engine bay or Underneath, and **Look from inside** shows the wiring from the driver's seat. You can also see it exploded or laid out.
 
 ![The wiring of the car in colors](docs/guide-elec.jpg)
 

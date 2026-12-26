@@ -2,6 +2,20 @@
 
 What is new in each version of the [3D Supra](https://silvertec-belgium.github.io/supra-a90-take-apart/). The newest version is at the top.
 
+## 2.2.1 (26 December 2026)
+
+The view you chose now stays on when you move the camera. All buttons were tried in every view.
+
+**Fixed**
+- **Electrical**: with **Look from inside**, the car was put together again. Now you see the wiring from the driver's seat. The view also stays on with Front, Side, Top, Engine bay and Underneath, on the lift, and when you show what flows through the car.
+- **Electrical, laid out**: a complete red car stood on top of the wiring, and the wires had lost their colors.
+- **Cutaway** and **Engine**: choosing what flows through it no longer brings back the whole car. The gearbox does the same for the power.
+- **Exploded**: Engine bay and Underneath no longer put the car together. Engine bay looks between the engine and the hood that floats above it.
+- **Laid out**: Front, Side, Rear and Top now look at the parts on the floor from that direction.
+- **Colors**: from **Inside** back to **Outside**, you return to the view you came from. The tour does the same when you close it.
+- Looking from inside while the car is on the lift: the camera now goes up with the car. Before, it ended under the car.
+- The button that puts the camera back now goes to the start of the view you are in, also in Cutaway and Laid out.
+
 ## 2.2 (26 December 2026)
 
 Much less scrolling. On a phone, View went from more than three screens long to less than one and a half, and Colors needs almost no scrolling.

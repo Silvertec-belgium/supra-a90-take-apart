@@ -164,7 +164,6 @@ dialog h2{font-size:19px;margin-top:0}dialog dl{display:grid;grid-template-colum
 #cirs i{width:14px;height:14px;border-radius:50%;flex:none;box-shadow:0 0 0 1px rgba(128,128,128,.55)}
 #cirs span{flex:1}#cirs small{opacity:.65}
 #cirs button[aria-pressed=false]{opacity:.45}#cirs button[aria-pressed=false] i{background:none!important}
-.elec #ev{display:flex}
 
 /* my car */
 #minebox .sw small{display:block;font-size:12px;color:var(--soft)}
