@@ -2,6 +2,19 @@
 
 What is new in each version of the [3D Supra](https://silvertec-belgium.github.io/supra-a90-take-apart/). The newest version is at the top.
 
+## 2.2.3 (26 December 2026)
+
+Nothing floats in the **Rolling chassis** view anymore, and both coolant reservoirs are now complete.
+
+**Fixed**
+- **The coolant reservoirs**, in every view: both were pressed flat by a step that keeps parts clear of the front wheel, so of the small one you only saw the cap. They are built again after the workshop manual: the large round one for the engine, with its level sensor, and the small one for the charge air cooler, each with its own cap and hoses.
+- **Rolling chassis**: the brake booster with the brake fluid reservoir is back. It sits on a clear wall behind the engine, with the pedals on the other side.
+- **Rolling chassis**: the steering column has its housing again, and a tube across the floor carries it. The pedals hang from that clear wall.
+- **Rolling chassis**: the radiators and the fan stand in a frame that is bolted to the bumper beam. The two side radiators, the air filter and both coolant reservoirs have their own supports, and no tube runs through a part anymore.
+
+**Changed**
+- The photos of the rolling chassis in the README and the user guide are new.
+
 ## 2.2.2 (26 December 2026)
 
 The whole app was gone through again: every view, button, drawing and workshop job, on a computer and on a phone, plus thousands of random clicks. What was wrong is fixed.

@@ -127,7 +127,7 @@ You can still click a part for its name, number and price, start the engine and 
 
 ### Rolling chassis: the car without its body
 
-Choose **Rolling chassis** above the picture. You see what the car stands and drives on: the floor and the rear of the bare body, the engine and gearbox, the exhaust, the fuel tank, the suspension, the steering, the brakes and the wheels.
+Choose **Rolling chassis** above the picture. You see what the car stands and drives on: the floor and the rear of the bare body, the engine and gearbox, the exhaust, the fuel tank, the radiators with both coolant reservoirs, the suspension, the steering, the brakes and the wheels.
 
 ![The rolling chassis on the screen](docs/guide-rolling.jpg)
 
@@ -137,7 +137,7 @@ Choose **Rolling chassis** above the picture. You see what the car stands and dr
 |---|---|
 | ![The bare lower body with the engine, gearbox, suspension, steering, brakes and wheels](docs/rolling-chassis.jpg) | ![All parts of the rolling chassis apart](docs/rolling-chassis-exploded.jpg) |
 
-**Good to know:** a real Supra has no separate frame. Its body is one welded shell that carries everything, so Toyota never builds it like this. This view shows the floor and the rear of that shell, simplified. The front of the body, the bulkhead, the engine cover and the brake booster are left out, so you can see the engine from all sides. The parts that were bolted to them are held by a show stand of black tubes and clear plates, as car makers do at a motor show. The stand is made up, and is not a Supra part. **Running gear** shows even less: only the suspension, steering, brakes, drive shafts and wheels.
+**Good to know:** a real Supra has no separate frame. Its body is one welded shell that carries everything, so Toyota never builds it like this. This view shows the floor and the rear of that shell, simplified. The front of the body, the bulkhead and the engine cover are left out, so you can see the engine from all sides. The parts that were bolted to them are held by a show stand of black tubes and clear plates, as car makers do at a motor show. The brake booster with the brake fluid reservoir and the pedals sit on a clear wall behind the engine, and a frame on the bumper beam carries the radiators. The stand is made up, and is not a Supra part. **Running gear** shows even less: only the suspension, steering, brakes, drive shafts and wheels.
 
 ### Look from inside or outside
 
