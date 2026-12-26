@@ -4,7 +4,7 @@ Take a Toyota GR Supra apart in your browser. This is an interactive 3D model of
 
 ### [▶ Open the 3D Supra](https://silvertec-belgium.github.io/supra-a90-take-apart/)
 
-It is free for **non-commercial use**, and there is nothing to install. Read the [user guide](USER-GUIDE.md) or see [what is new](CHANGELOG.md).
+It is free for **non-commercial use**, and there is nothing to install. Read the [user guide](USER-GUIDE.md), see [what is new](CHANGELOG.md), or look at [what is planned](ROADMAP.md).
 
 > **Please note:** this is a hobby project, not a Toyota product and not a repair manual. Shapes, part numbers, prices, torques and repair steps can be wrong. Read the [disclaimer](#disclaimer) before you work on a car.
 
@@ -150,11 +150,11 @@ Everything helps to make this better, small things too.
 | **[Share an idea](https://github.com/Silvertec-belgium/supra-a90-take-apart/issues/new?template=request-a-feature.yml)** | A new feature, a nicer look, more detail on a part, or something that could be easier |
 | **[Share a repair tip](https://github.com/Silvertec-belgium/supra-a90-take-apart/issues/new?template=share-a-tip.yml)** | Something you learned while you worked on your own Supra |
 
-You can add photos and screenshots. You need a free GitHub account, and what you post is public. You can also [see what others asked](https://github.com/Silvertec-belgium/supra-a90-take-apart/issues?q=is%3Aissue).
+You can add photos and screenshots. You need a free GitHub account, and what you post is public. The [roadmap](ROADMAP.md) shows what is planned, such as the other Supra models. You can also [see what others asked](https://github.com/Silvertec-belgium/supra-a90-take-apart/issues?q=is%3Aissue).
 
 ## Which Supra is it?
 
-The model starts as a European 3.0 from 2019 with left-hand drive (model code DB41L-ZRLW). Under **My car** you can change it to yours. Parts for other versions and countries are marked.
+The model starts as a European 3.0 from 2019 with left-hand drive (model code DB41L-ZRLW). Under **My car** you can change it to yours. Parts for other versions and countries are marked. The 32 other models are on the [roadmap](ROADMAP.md#long-term-all-other-models).
 
 ## Disclaimer
 

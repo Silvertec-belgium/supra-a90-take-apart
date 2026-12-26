@@ -68,7 +68,7 @@ You can click the part itself or its name in the picture. Use a short press: whe
 | A91 Edition | United States, 2021 | Blue stitching, matte black wheels, JBL sound |
 | A91-CF Edition | United States, 2022 | Black and red Alcantara, carbon parts, matte black wheels |
 
-Not in the list, or not sure? Choose **I don't know, or another version** and fill in what you know. The versions come from Toyota's own press releases and price lists, but the equipment can differ from country to country. The four-cylinder 2.0 is not in this model.
+Not in the list, or not sure? Choose **I don't know, or another version** and fill in what you know. The versions come from Toyota's own press releases and price lists, but the equipment can differ from country to country. The four-cylinder 2.0 is not in this model. It is on the [roadmap](ROADMAP.md#long-term-all-other-models), like the other Supra models.
 
 Parts for other cars stay hidden. Your choices are kept in your own browser and are not sent anywhere. **Start again** clears them. **Change** at the top lets you pick another version.
 
