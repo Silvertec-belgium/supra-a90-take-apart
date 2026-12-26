@@ -85,6 +85,8 @@ Search by name or number, or open a drawing. The drawings are made from the 3D m
 | ![The dashboard and the black interior](docs/inside.jpg) | ![The black sport seats](docs/seats.jpg) |
 | **Engine** | **Electrical system** |
 | ![The engine on its own](docs/engine.jpg) | ![The wiring of the whole car in colors](docs/electrical.jpg) |
+| **The engine bay without the engine cover** | |
+| ![The open hood of the red Supra, with the head cover, the ignition coils, the intake manifold and the throttle body](docs/engine-bay.jpg) | |
 
 ## User guide
 

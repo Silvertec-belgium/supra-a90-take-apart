@@ -271,6 +271,10 @@ The names and years come from Toyota's own [price list for Belgium of June 2019]
 
 **On the car** lists the parts you can take off one by one. Search for a word, such as "turbo", or open a group. Tap a part to see it on the car. The camera goes to the side where the part sits, and the hood opens or the body turns see-through when it is hidden. A part that is still behind something else shines through it in blue. The list always holds all parts. If you are looking at the engine and choose a door, the whole car comes back.
 
+**Take off** removes the part you chose, so you can see what is behind it. **Put back** returns it. Try it with the **Engine cover** and the hood open:
+
+![The engine bay without the engine cover, with the ignition coils, the intake manifold and the throttle body](docs/engine-bay.jpg)
+
 **Part numbers** is the catalog, with more than 2,000 parts of the car.
 
 ![A drawing with numbers and names of the parts](docs/guide-parts.jpg)

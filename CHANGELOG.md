@@ -2,6 +2,22 @@
 
 What is new in each version of the [3D Supra](https://silvertec-belgium.github.io/supra-a90-take-apart/). The newest version is at the top.
 
+## 2.3.3 (26 December 2026)
+
+The top of the engine now follows photos of a real Supra engine, and parts in the engine bay no longer run through each other.
+
+**Changed**
+- **Intake manifold**: built again after photos from the front, the top and below. It has the ribs on top, the pipes to the cylinder head and the flange for the throttle body. It also sits higher and closer to the cylinder head, as on the real engine.
+- **Top of the engine**: a wider head cover, a thicker fuel rail, bigger ignition coils, and hoses, looms and a cable duct that run as in the photos.
+- **Turbo side**: the exhaust pipes of the turbocharger and the side of the cylinder head follow a photo of the engine on a stand and Toyota's drawings.
+- **Engine cover**: it follows the new parts below it, and the folds at the front are smooth.
+- New photos of the engine, the cutaway, the rolling chassis and the coolant in the README and the user guide.
+
+**Fixed**
+- **Parts that ran through each other**: the parts in the engine bay were measured against each other. The cable duct, throttle body, charge pipe, small coolant reservoir, hoses, looms, wastegate motor and battery cable now go past each other. A few overlaps of less than a centimeter remain, mostly under the engine cover.
+- **Air filter box**: it ran into the strut tower, a beam of the body and the wheel arch. Now it stays clear of them.
+- **Engine computer**: the computer and its plugs ran into the left strut tower. Now they sit beside it.
+
 ## 2.3.2 (26 December 2026)
 
 The exhaust is now like that of the real six-cylinder. Thanks to the member of the SupraMKV forum who saw the mistake.
