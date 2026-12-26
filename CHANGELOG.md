@@ -2,6 +2,11 @@
 
 What is new in each version of the [3D Supra](https://silvertec-belgium.github.io/supra-a90-take-apart/). The newest version is at the top.
 
+## 2.1.2 (26 December 2026)
+
+**Solved**
+- The signs on the shift paddles were the wrong way around. The right paddle now shows "+" (shift up) and the left one "-" (shift down), as on the real car.
+
 ## 2.1.1 (26 December 2026)
 
 **Solved**
