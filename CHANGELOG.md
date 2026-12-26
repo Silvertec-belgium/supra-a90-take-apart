@@ -2,6 +2,12 @@
 
 What is new in each version of the [3D Supra](https://silvertec-belgium.github.io/supra-a90-take-apart/). The newest version is at the top.
 
+## 2.1.6 (26 December 2026)
+
+**Solved**
+- Propeller shaft: the two halves were not connected. The rear half sat about 3 cm too low, with a gap between them. They now meet in one joint just behind the center bearing, the front half runs through the middle of that bearing, and the rear half is joined to the final drive. Both halves turn together.
+- Parts and Workshop: the rubber coupling of the propeller shaft was shown at both ends. The parts list has one, at the gearbox, with three bolts from each side. That is what you see now.
+
 ## 2.1.5 (26 December 2026)
 
 **Changed**
