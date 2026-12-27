@@ -6,21 +6,64 @@ This is a hobby project, so there are no dates and no promises. The order can ch
 
 | | When | What it is about |
 |---|---|---|
-| 🔴 | [Very short term](#very-short-term) | The next version |
+| 🔴 | [Very short term](#very-short-term) | A more realistic 3D model. [You can help](#how-you-can-help-with-realism) |
 | 🟠 | [Middle term](#middle-term) | Getting the app ready for more than one Supra |
 | 🔵 | [Long term](#long-term-all-other-models) | The 32 other models |
 | ⚪ | [Extremely long term](#extremely-long-term) | Big ideas that may never happen |
 
 ## Very short term
 
-Next in line, now that [version 2.1](CHANGELOG.md) is finished.
-
+- **[More realism.](https://github.com/Silvertec-belgium/supra-a90-take-apart/issues/3)** The 3D model should look as real as possible. We are working on the first two steps now:
+  1. **Right shapes and sizes**, compared with Toyota's drawings. Parts that touch on the real car should touch here too.
+  2. **Finer details**: rounder edges, bolts, and the rough surface of cast metal.
+  3. **Better materials**, light and reflections.
+  4. **Detail that suits your device.** A fast computer shows everything. A slower computer or phone gets less detail by itself, or you choose the level.
 - **[Choose your car by its model code.](https://github.com/Silvertec-belgium/supra-a90-take-apart/issues/1)** My car shows all 33 models, and tells which ones are ready.
+
+## How you can help with realism
+
+Toyota's drawings show which parts there are, but not every curve and surface. **Photos of a real car help the most.** The intake manifold is a good example: in [version 2.3.3](CHANGELOG.md) it was built again from photos of a real engine.
+
+Look at your own Supra next to the 3D model. What is different?
+
+![The engine bay in the 3D model, as it looks today](docs/engine-bay.jpg)
+
+**What we can use**
+
+| What | What helps us most |
+|---|---|
+| **Engine bay** | With the engine cover and the other covers off, from the front and from both sides |
+| **Hard to see places** | The turbo side, the back of the engine, and how hoses and wires run |
+| **Underneath** | With the covers off: the gearbox, the exhaust, the axles and the suspension |
+| **Loose parts** | A part that is off the car, from all sides. Very useful during a repair or a rebuild |
+| **Surfaces** | Close-ups of plastic, cast aluminum, rubber, stickers and markings |
+| **Sizes** | Length, width and height of a part, or a 3D scan that you made yourself |
+
+**How to take a useful photo**
+
+- Take several photos of the same part: front, back, both sides, top and bottom.
+- Stand a little further away and zoom in. Very close by, the shape gets distorted.
+- Use daylight and no flash, and check that the photo is sharp.
+- Put a ruler next to the part, so we can see how big it is.
+- Tell which car it is: the model code or the year, the engine and the gearbox.
+
+**Where to send it**
+
+- Photos and sizes: add them as a comment to [More realism](https://github.com/Silvertec-belgium/supra-a90-take-apart/issues/3).
+- Something that looks wrong: use [Report a problem](https://github.com/Silvertec-belgium/supra-a90-take-apart/issues/new?template=report-a-problem.yml). A screenshot of the app next to a photo from the same side works best.
+- How smoothly it runs on your phone or tablet: tell us in [Tested on real phones and tablets](https://github.com/Silvertec-belgium/supra-a90-take-apart/issues/4).
+
+You need a free GitHub account.
+
+**Good to know**
+
+- Only share photos and scans that you made yourself. We use them to get the shape, the color and the surface of a part right.
+- Everything you post is public. Leave out your license plate, chassis number and faces, and remove the location from the photo.
+- Be safe: only with the engine off and cold, and never under a car that stands on just a jack.
 
 ## Middle term
 
 - **[Room for more models.](https://github.com/Silvertec-belgium/supra-a90-take-apart/issues/2)** Load only what is different for your car, so the page does not get slower with every model.
-- **[Fewer estimates.](https://github.com/Silvertec-belgium/supra-a90-take-apart/issues/3)** Put hoses, thin wires and small parts in their exact place, with photos of real cars.
 - **[Tested on real phones and tablets](https://github.com/Silvertec-belgium/supra-a90-take-apart/issues/4)**, with the picture quality set right for each.
 
 ## Long term: all other models
