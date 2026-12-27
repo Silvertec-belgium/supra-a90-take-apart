@@ -28,7 +28,21 @@ Look at your own Supra next to the 3D model. What is different?
 
 ![The engine bay in the 3D model, as it looks today](docs/engine-bay.jpg)
 
-**What we can use**
+**Most wanted right now**
+
+These photos of a 3.0 six-cylinder would help the most. Left and right are seen from the driver's seat.
+
+| | Part | From which side |
+|:---:|---|---|
+| 1 | **Engine block** | From the right (the side of the turbo and the exhaust) and from below, if possible with the turbo or the cover under the engine off |
+| 2 | **Top of the engine** | From above, with the plastic engine cover off, so the cylinder head cover and the ignition coils show |
+| 3 | **Both strut towers** | From above |
+| 4 | **Air filter box** | From the front, on the right side of the car |
+| 5 | **Brake fluid reservoir and brake booster** | From above, on the driver's side of a left-hand drive car |
+| 6 | **Oil pan** | From below, front and side, with the cover under the engine off |
+| 7 | **Front of the engine with the coolant hoses** | From the front, with the black panel above the radiator off |
+
+**What else we can use**
 
 | What | What helps us most |
 |---|---|
