@@ -7,7 +7,7 @@ This is a hobby project, so there are no dates and no promises. The order can ch
 | | When | What it is about |
 |---|---|---|
 | 🔴 | [Very short term](#very-short-term) | A more realistic 3D model. [You can help](#how-you-can-help-with-realism) |
-| 🟠 | [Middle term](#middle-term) | Getting the app ready for more than one Supra |
+| 🟠 | [Middle term](#middle-term) | Schematics for a fast lookup, and getting the app ready for more than one Supra |
 | 🔵 | [Long term](#long-term-all-other-models) | The 32 other models |
 | ⚪ | [Extremely long term](#extremely-long-term) | Big ideas that may never happen |
 
@@ -79,6 +79,10 @@ You need a free GitHub account.
 
 - **[Room for more models.](https://github.com/Silvertec-belgium/supra-a90-take-apart/issues/2)** Load only what is different for your car, so the page does not get slower with every model.
 - **[Tested on real phones and tablets](https://github.com/Silvertec-belgium/supra-a90-take-apart/issues/4)**, with the picture quality set right for each.
+- **[Schematics, in 2D and 3D.](https://github.com/Silvertec-belgium/supra-a90-take-apart/issues/16)** For people who want to look up a part fast. This comes after [More realism](https://github.com/Silvertec-belgium/supra-a90-take-apart/issues/3), because the 3D model has to be better first.
+  - On the first screen you choose: the schematics, or the whole car in 3D.
+  - The schematics have the same folders as the car, each with a small preview picture. Every car model gets its own set.
+  - In a folder you see the drawing in 2D with its labels, and a parts list with descriptions. One button switches the same drawing to 3D.
 
 ## Long term: all other models
 
