@@ -162,6 +162,7 @@ Everything helps to make this better, small things too.
 | | |
 |---|---|
 | **[Report a problem](https://github.com/Silvertec-belgium/supra-a90-take-apart/issues/new?template=report-a-problem.yml)** | Something doesn't work, a part looks wrong or sits in the wrong place, or a part number, price or repair step is not correct |
+| **[Improve a part](https://github.com/Silvertec-belgium/supra-a90-take-apart/issues/new?template=improve-a-part.yml)** | A part looks different on your own Supra. Give its part number, tell what must be improved, and add a photo of at least one side |
 | **[Share an idea](https://github.com/Silvertec-belgium/supra-a90-take-apart/issues/new?template=request-a-feature.yml)** | A new feature, a nicer look, more detail on a part, or something that could be easier |
 | **[Share a repair tip](https://github.com/Silvertec-belgium/supra-a90-take-apart/issues/new?template=share-a-tip.yml)** | Something you learned while you worked on your own Supra |
 | **[Share photos of real parts](ROADMAP.md#how-you-can-help-with-realism)** | Help to make the 3D model more realistic, with photos or sizes of the parts of your own Supra |

@@ -1,0 +1,97 @@
+name: Improve a part
+description: Does a part look different on your own Supra? Give us its part number, tell us what must be improved, and add photos.
+title: "[Part] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping to make the 3D Supra more realistic!
+        One part per form, please. Everything you post here is public, so leave out private things such as your address, license plate or chassis number, and remove the location from your photos.
+  - type: input
+    id: partnumber
+    attributes:
+      label: Exact part number
+      description: You can find it on the part itself, on its packaging, or in the app under Parts, Part numbers.
+      placeholder: "For example: 13750-WA012"
+    validations:
+      required: true
+      min_length: 10
+  - type: textarea
+    id: improve
+    attributes:
+      label: What must be improved?
+      description: Tell us what is different from the real part. For example the shape, the size, the color, the material or the place in the car.
+      placeholder: "For example: the real part has three ribs on top, and the 3D model has only two"
+    validations:
+      required: true
+  - type: input
+    id: car
+    attributes:
+      label: Your car
+      description: Country, year, engine and gearbox. The same part can look different on another version.
+      placeholder: "For example: Belgium, 2019, 3.0 automatic"
+  - type: markdown
+    attributes:
+      value: |
+        ## Photos of the part
+        Add a photo to **at least one** of the six fields below. More sides help us more.
+        Think of the part as it sits in the car. Left and right are seen from the driver's seat, and the front is the side that points to the front of the car.
+        Use daylight and no flash. A ruler next to the part shows us how big it is.
+  - type: upload
+    id: photo-top
+    attributes:
+      label: "Photo: Top"
+      description: The part seen from above.
+    validations:
+      required: false
+      accept: ".png,.jpg,.jpeg,.webp"
+  - type: upload
+    id: photo-bottom
+    attributes:
+      label: "Photo: Bottom"
+      description: The part seen from below.
+    validations:
+      required: false
+      accept: ".png,.jpg,.jpeg,.webp"
+  - type: upload
+    id: photo-front
+    attributes:
+      label: "Photo: Front"
+      description: The side that points to the front of the car.
+    validations:
+      required: false
+      accept: ".png,.jpg,.jpeg,.webp"
+  - type: upload
+    id: photo-rear
+    attributes:
+      label: "Photo: Rear"
+      description: The side that points to the back of the car.
+    validations:
+      required: false
+      accept: ".png,.jpg,.jpeg,.webp"
+  - type: upload
+    id: photo-left
+    attributes:
+      label: "Photo: Left"
+      description: The left side, seen from the driver's seat.
+    validations:
+      required: false
+      accept: ".png,.jpg,.jpeg,.webp"
+  - type: upload
+    id: photo-right
+    attributes:
+      label: "Photo: Right"
+      description: The right side, seen from the driver's seat.
+    validations:
+      required: false
+      accept: ".png,.jpg,.jpeg,.webp"
+  - type: checkboxes
+    id: check
+    attributes:
+      label: Check before you send
+      options:
+        - label: I added a photo to at least one of the six photo fields.
+          required: true
+        - label: I took the photos myself, or I may share them.
+          required: true

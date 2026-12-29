@@ -63,7 +63,8 @@ These photos of a 3.0 six-cylinder would help the most. Left and right are seen 
 
 **Where to send it**
 
-- Photos and sizes: add them as a comment to [More realism](https://github.com/Silvertec-belgium/supra-a90-take-apart/issues/3).
+- Photos of one part: use [Improve a part](https://github.com/Silvertec-belgium/supra-a90-take-apart/issues/new?template=improve-a-part.yml). You need its exact part number, and there is a photo field for each side.
+- Other photos and sizes: add them as a comment to [More realism](https://github.com/Silvertec-belgium/supra-a90-take-apart/issues/3).
 - Something that looks wrong: use [Report a problem](https://github.com/Silvertec-belgium/supra-a90-take-apart/issues/new?template=report-a-problem.yml). A screenshot of the app next to a photo from the same side works best.
 - How smoothly it runs on your phone or tablet: tell us in [Tested on real phones and tablets](https://github.com/Silvertec-belgium/supra-a90-take-apart/issues/4).
 

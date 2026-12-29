@@ -341,6 +341,7 @@ When you leave the Workshop or a drawing, the light, the camera and the running 
 | It is slow | Under **View**, set **Picture quality** to **Light**. Choose Car park or Studio, close other tabs, and switch off part names. On a Windows laptop with two graphics chips, [let the browser use the fast one](#slow-on-windows-let-the-browser-use-the-graphics-card) |
 | A part is missing | Press **Put everything back** under View, and look under **My car** whether the part is hidden for your car |
 | Something is wrong | [Report a problem](https://github.com/Silvertec-belgium/supra-a90-take-apart/issues/new?template=report-a-problem.yml) |
+| A part looks different on your own Supra | [Improve a part](https://github.com/Silvertec-belgium/supra-a90-take-apart/issues/new?template=improve-a-part.yml). You need its exact part number and a photo of at least one side: top, bottom, front, rear, left or right |
 | Something is missing or could be better | [Share an idea](https://github.com/Silvertec-belgium/supra-a90-take-apart/issues/new?template=request-a-feature.yml) |
 
 ### Slow on Windows? Let the browser use the graphics card
